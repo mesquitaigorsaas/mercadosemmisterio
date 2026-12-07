@@ -1,26 +1,26 @@
 {
-  "data": "2026-12-06",
-  "escritoEm": "2026-12-06T19:17:05.602Z",
-  "titulo": "Fed duro, dúvidas sobre IA e pressão na Nvidia marcam a semana do Nasdaq",
+  "data": "2026-12-07",
+  "escritoEm": "2026-12-07T20:45:52.085Z",
+  "titulo": "Dúvidas com a IA e Fed mais duro pesam no Nasdaq",
   "paragrafos": [
-    "O tema principal do dia são os juros americanos. O Fed deve seguir com as altas de juros apesar dos alertas de Wall Street [1], e as bolsas chegam à semana com duas dores de cabeça: novas dúvidas sobre a inteligência artificial e a próxima decisão do Fed [2]. Isso importa para o Nasdaq porque juros mais altos diminuem o valor que o mercado dá aos lucros futuros das empresas de tecnologia, que são a maior parte do índice. A pressão de Washington pela saída de Jensen Huang do comando da Nvidia [3] aumenta o desconforto, já que a Nvidia é uma das maiores empresas do índice.",
-    "Fora dos EUA, o Banco do Japão informou ao governo que planeja elevar os juros na próxima semana [4], o que tende a pressionar os juros no mundo todo. A alta do dólar enfrenta um teste com o Fed e um dado importante de inflação pela frente [5]. Trump voltou a pedir um corte \"gigante\" de juros e culpou o Fed pelo mercado imobiliário [6], mas a decisão é do Fed, que se reúne nesta semana [7]. Também há notícias neutras: Wall Street passa a ter pregão de 23 horas por dia a partir deste domingo [8], e a queda das criptomoedas não deve afetar os Treasuries [9], um pequeno alívio. Os analistas esperam lucro recorde no S&P 500 no ano que vem, mas costumam exagerar [10], e a IA muda o mercado de trabalho sem necessariamente acabar com empregos [11].",
-    "Os dados oficiais mostram a economia na fase de inflação: o CPI está em 4,08% em 12 meses (out/2026), acima da meta de 2% do Fed. Nessa fase, emprego fraco ajuda o Nasdaq e emprego forte atrapalha, porque mexe na expectativa de juros. O payroll de nov/2026 (preliminar, divulgado em 04/12/2026) veio em -6 mil vagas, contra uma média dos 3 meses anteriores de +111 mil: emprego esfriando, por isso vota a favor do Nasdaq. Já o desemprego caiu para 4,0% (antes 4,1%), o que vota contra, e o salário médio por hora subiu +0,21% no mês (+2,97% em 12 meses), ritmo neutro. Os juros do Treasury de 2 anos ficaram em 4,86% (dia anterior 4,86%) e os de 10 anos em 5,08% (dia anterior 5,07%), em 03/12/2026: praticamente parados. O Nasdaq 100 fechou em 26.895,39 pontos em 04/12/2026, com -2,59% no dia, sinal de humor negativo."
+    "O tema principal do dia é a desconfiança com a inteligência artificial. O Nasdaq e o S&P 500 recuaram com preocupações sobre o crescimento da IA [1], e as ações enfrentam ao mesmo tempo novas dúvidas sobre a IA e a próxima decisão de juros do Fed [2]. Ações de nuvem como a CoreWeave caíram [3], a Nvidia perdeu um prazo de entrega de relatório [4] e está sob escrutínio [5], e o Nasdaq chegou a cair com o tombo da Tesla [7]. Isso importa porque o Nasdaq é dominado por grandes empresas de tecnologia: quando o mercado duvida da IA, o índice sente primeiro.",
+    "O outro tema forte é o Fed, que decide os juros nesta semana. Economistas preveem duas altas seguidas [8], e a leitura é que o dado de emprego fraco não deve impedir a alta [9]. Trump voltou a pedir um corte de juros grande [14], mas a decisão é do Fed. Há alívios: os futuros americanos subiram com alívio sobre a Nvidia [6], o dólar recuou antes do Fed [11], o emprego abaixo do esperado pode desmontar apostas no dólar [10], e Morgan Stanley [16] e outro analista [15] veem espaço para as ações depois da reunião. Os rendimentos dos títulos americanos ficaram estáveis antes da decisão [13].",
+    "Nos dados oficiais, o payroll de novembro veio em -6 mil vagas (preliminar), bem abaixo da média de +111 mil dos 3 meses anteriores, mas o desemprego caiu para 4,0% (antes 4,1%) e o salário por hora subiu +0,21% no mês (+2,97% em 12 meses). A inflação ao consumidor está em 4,08% em 12 meses (out/2026), acima de 3%: a economia está na fase de inflação, em que emprego fraco ajuda o Nasdaq (menos pressão por juros) e emprego forte atrapalha. Por isso o payroll fraco vota a favor, enquanto o desemprego em queda e a própria inflação votam contra. Os juros do Treasury de 2 anos estão em 4,86% e os de 10 anos em 5,08%, praticamente parados, e o Nasdaq 100 fechou em 26.895,39 pontos em 04/12/2026, com queda de -2,59% no dia."
   ],
   "espera": [
-    "As pistas oficiais para o próximo payroll, que sai às 8h30 de Nova York (a data ainda não consta nos dados oficiais usados aqui), apontam um emprego ainda firme. O emprego privado do ADP foi de +76 mil em nov/2026, perto da média dos 3 meses anteriores de +63 mil (neutro). Os pedidos de seguro-desemprego ficaram em 181 mil na semana até 28/11/2026, abaixo da média de 4 semanas de 194,0 mil, sinal de poucas demissões. Os pedidos contínuos foram de 1,730 milhão na semana até 21/11/2026 (4 semanas antes, 1,717 milhão), dentro do normal recente. E as vagas abertas do JOLTS subiram para 7,74 milhões em out/2026 (antes 7,53 milhões), outro sinal de emprego forte.",
-    "Com a inflação acima de 3%, um próximo payroll forte tenderia a reforçar a ideia de juros altos por mais tempo, o que pesaria no Nasdaq; um payroll fraco, como o de novembro, aliviaria essa pressão. Antes disso, o mercado acompanha a decisão do Fed desta semana [7], o dado de inflação que se aproxima [5] e a alta de juros esperada no Japão [4], além dos novos números semanais de seguro-desemprego. Este resumo é refeito todos os dias."
+    "As pistas oficiais para o próximo payroll estão divididas. O ADP mostrou +76 mil vagas privadas em novembro, perto da média de +63 mil dos 3 meses anteriores. Os pedidos de seguro-desemprego ficaram em 181 mil na semana até 28/11/2026, abaixo da média de 4 semanas de 194,0 mil, sinal de emprego firme. Os pedidos contínuos estão em 1,730 milhão (4 semanas antes, 1,717 milhão), e as vagas abertas (JOLTS) subiram para 7,74 milhões em outubro (antes 7,53 milhões). A data do próximo payroll ainda não consta nos dados oficiais coletados; ele sai sempre às 8h30 de Nova York.",
+    "Com a inflação alta, um payroll forte tenderia a reforçar a ideia de mais juros e pesar no Nasdaq, enquanto um payroll fraco aliviaria essa pressão. Antes disso, o mercado ainda passa pela decisão de juros do Fed e por um dado de inflação [12], além dos novos pedidos semanais de seguro-desemprego. Este resumo é refeito todos os dias."
   ],
   "manchetes": [
     {
-      "regiao": "eua",
-      "fonte": "MarketWatch",
-      "titulo": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
-      "link": "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808?mod=mw_rss_topstories",
-      "idioma": "en",
-      "publicado_em": "2026-12-05T12:30:00+00:00",
+      "regiao": "brasil",
+      "fonte": "InfoMoney",
+      "titulo": "Nasdaq e S&P 500 recuam com preocupações sobre crescimento da IA",
+      "link": "https://www.infomoney.com.br/mercados/nasdaq-e-sp-500-recuam-com-preocupacoes-sobre-crescimento-da-ia/",
+      "idioma": "pt",
+      "publicado_em": "2026-12-07T15:33:16+00:00",
       "sinal": -1,
-      "porque": "Fed seguindo com altas de juros é sinal de política dura, o que pesa nas ações de tecnologia."
+      "porque": "As duas principais bolsas de tecnologia de Nova York caíram com dúvidas sobre o crescimento da IA, tema que sustenta o Nasdaq."
     },
     {
       "regiao": "eua",
@@ -30,27 +30,97 @@
       "idioma": "en",
       "publicado_em": "2026-12-06T14:00:00+00:00",
       "sinal": -1,
-      "porque": "Dúvidas sobre IA e a decisão do Fed sobre juros são dois focos de pressão para as bolsas."
+      "porque": "Dúvidas novas sobre a IA e a próxima decisão de juros do Fed pesam juntas sobre as ações."
     },
     {
       "regiao": "eua",
       "fonte": "MarketWatch",
-      "titulo": "Washington wants Jensen Huang out at Nvidia — and Wall Street is betting he survives",
-      "link": "https://www.marketwatch.com/story/washington-wants-jensen-huang-out-at-nvidia-and-wall-street-is-betting-he-survives-48f80176?mod=mw_rss_topstories",
+      "titulo": "Two reasons CoreWeave and other neocloud stocks are falling on Monday",
+      "link": "https://www.marketwatch.com/story/two-reasons-coreweave-and-other-neocloud-stocks-are-falling-on-monday-09b6f642?mod=mw_rss_topstories",
       "idioma": "en",
-      "publicado_em": "2026-12-05T13:00:00+00:00",
+      "publicado_em": "2026-12-07T19:25:00+00:00",
       "sinal": -1,
-      "porque": "Pressão política sobre o comando da Nvidia é um problema para uma das maiores empresas do Nasdaq."
+      "porque": "Ações de nuvem ligadas à IA em queda mostram desconfiança com o setor que puxa o Nasdaq."
+    },
+    {
+      "regiao": "eua",
+      "fonte": "MarketWatch",
+      "titulo": "Nvidia missed its filing deadline. Its next one falls on the day the Fed decides rates.",
+      "link": "https://www.marketwatch.com/story/nvidia-missed-its-filing-deadline-its-next-one-falls-on-the-day-the-fed-decides-rates-81ecf8ab?mod=mw_rss_topstories",
+      "idioma": "en",
+      "publicado_em": "2026-12-07T12:31:00+00:00",
+      "sinal": -1,
+      "porque": "A Nvidia, maior peso do Nasdaq, perdeu um prazo de entrega de relatório, o que gera insegurança."
+    },
+    {
+      "regiao": "brasil",
+      "fonte": "Investing.com Brasil",
+      "titulo": "Nvidia sob escrutínio, Fed e riscos da IA: o que move os mercados",
+      "link": "https://br.investing.com/news/economy-news/nvidia-sob-escrutinio-fed-e-riscos-da-ia-o-que-move-os-mercados-2146624",
+      "idioma": "pt",
+      "publicado_em": "2026-12-07T08:57:02+00:00",
+      "sinal": -1,
+      "porque": "A Nvidia sob escrutínio, somada aos riscos da IA e ao Fed, deixa o investidor mais cauteloso."
+    },
+    {
+      "regiao": "brasil",
+      "fonte": "Investing.com Brasil",
+      "titulo": "Futuros de ações dos EUA sobem com alívio sobre Nvidia; foco no Fed",
+      "link": "https://br.investing.com/news/stock-market-news/futuros-de-acoes-dos-eua-sobem-com-alivio-sobre-nvidia-foco-no-fed-2146468",
+      "idioma": "pt",
+      "publicado_em": "2026-12-07T00:00:06+00:00",
+      "sinal": 1,
+      "porque": "O alívio com a Nvidia fez os futuros das bolsas americanas subirem, um respiro para o Nasdaq."
     },
     {
       "regiao": "brasil",
       "fonte": "Money Times",
-      "titulo": "Banco do Japão informou ao governo que planeja elevar juros na próxima semana, diz agência",
-      "link": "https://www.moneytimes.com.br/banco-do-japao-informou-ao-governo-que-planeja-elevar-juros-na-proxima-semana-diz-agencia/",
+      "titulo": "Wall Street opera sem direção única; Nasdaq cai 1% com tombo de Tesla",
+      "link": "https://www.moneytimes.com.br/wall-street-abertura-7-12-26-lils/",
       "idioma": "pt",
-      "publicado_em": "2026-12-06T13:59:53+00:00",
+      "publicado_em": "2026-12-07T14:56:47+00:00",
       "sinal": -1,
-      "porque": "Juros subindo no Japão tendem a pressionar os juros globais, inclusive os dos EUA."
+      "porque": "O Nasdaq caiu puxado pelo tombo da Tesla, uma das grandes empresas de tecnologia."
+    },
+    {
+      "regiao": "brasil",
+      "fonte": "Folha Mercado",
+      "titulo": "Economistas preveem duas altas consecutivas de juros pelo Fed",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/economistas-preveem-duas-altas-consecutivas-de-juros-pelo-fed.shtml",
+      "idioma": "pt",
+      "publicado_em": "2026-12-07T14:30:00+00:00",
+      "sinal": -1,
+      "porque": "Economistas esperam o Fed subindo juros duas vezes seguidas: juros mais altos pesam no Nasdaq."
+    },
+    {
+      "regiao": "brasil",
+      "fonte": "Investing.com Brasil",
+      "titulo": "Dado sobre emprego pode reacender debate no Fed sobre saúde do mercado de trabalho, mas não impedirá alta dos juros",
+      "link": "https://br.investing.com/news/economy-news/dado-sobre-emprego-pode-reacender-debate-no-fed-sobre-saude-do-mercado-de-trabalho-mas-nao-impedira-alta-dos-juros-2146958",
+      "idioma": "pt",
+      "publicado_em": "2026-12-07T13:15:01+00:00",
+      "sinal": -1,
+      "porque": "Mesmo com o dado de emprego fraco, a leitura é que o Fed não deixará de subir juros, o que pesa no Nasdaq."
+    },
+    {
+      "regiao": "europa",
+      "fonte": "CNBC Europe",
+      "titulo": "Asset managers have bet big on the dollar. The surprise jobs miss could upend the trade",
+      "link": "https://www.cnbc.com/2026/12/07/dollar-rally-fed-jobs-report.html",
+      "idioma": "en",
+      "publicado_em": "2026-12-07T11:01:00+00:00",
+      "sinal": 1,
+      "porque": "O emprego abaixo do esperado pode enfraquecer a aposta no dólar, e dólar mais fraco costuma aliviar as bolsas americanas."
+    },
+    {
+      "regiao": "eua",
+      "fonte": "Investing.com",
+      "titulo": "Sterling today: Pound edges up as dollar eases before Fed",
+      "link": "https://www.investing.com/news/forex-news/sterling-today-pound-edges-up-as-dollar-eases-before-fed-5070310",
+      "idioma": "en",
+      "publicado_em": "2026-12-07T10:30:01+00:00",
+      "sinal": 1,
+      "porque": "O dólar recuando antes do Fed é um sinal de alívio para as condições financeiras."
     },
     {
       "regiao": "eua",
@@ -60,37 +130,57 @@
       "idioma": "en",
       "publicado_em": "2026-12-06T13:00:00+00:00",
       "sinal": 0,
-      "porque": "A alta do dólar está em teste antes do Fed e de um dado de inflação: o rumo ainda está aberto."
+      "porque": "A alta do dólar será testada pelo Fed e por um dado de inflação: o rumo ainda está em aberto."
     },
     {
-      "regiao": "brasil",
-      "fonte": "Investing.com Brasil",
-      "titulo": "Trump exige corte \"gigante\" de juros e culpa o Fed pelo mercado imobiliário",
-      "link": "https://br.investing.com/news/most-popular-news/trump-exige-corte-gigante-de-juros-e-culpa-o-fed-pelo-mercado-imobiliario-2146419",
-      "idioma": "pt",
-      "publicado_em": "2026-12-06T15:26:46+00:00",
+      "regiao": "europa",
+      "fonte": "CNBC Europe",
+      "titulo": "Treasury yields hold steady ahead of Fed decision and $119 billion in auctions",
+      "link": "https://www.cnbc.com/2026/12/07/treasury-yields-bonds-fed.html",
+      "idioma": "en",
+      "publicado_em": "2026-12-07T09:54:29+00:00",
       "sinal": 0,
-      "porque": "Trump pede corte grande de juros, mas quem decide é o Fed: pressão política sem efeito direto."
-    },
-    {
-      "regiao": "brasil",
-      "fonte": "Money Times",
-      "titulo": "A última Super Quarta do ano chegou: Copom, Fed e IPCA dominam a agenda da semana",
-      "link": "https://www.moneytimes.com.br/a-ultima-superquarta-do-ano-chegou-copom-fed-e-ipca-dominam-a-agenda-da-semana-jcav/",
-      "idioma": "pt",
-      "publicado_em": "2026-12-06T14:45:00+00:00",
-      "sinal": 0,
-      "porque": "Mostra que a decisão do Fed está na agenda da semana; o efeito depende do resultado."
+      "porque": "Os rendimentos dos títulos americanos ficaram estáveis antes do Fed e de grandes leilões: sem efeito por enquanto."
     },
     {
       "regiao": "brasil",
       "fonte": "InfoMoney",
-      "titulo": "Wall Street terá pregão de 23 horas por dia a partir deste domingo; veja o que muda",
-      "link": "https://www.infomoney.com.br/mercados/wall-street-bolsas-americanas-pregao-23-horas-negociacao/",
+      "titulo": "Trump volta a atacar Fed e pede ‘corte gigantesco’ às vésperas de decisão sobre juros",
+      "link": "https://www.infomoney.com.br/mundo/trump-volta-a-atacar-fed-e-pede-corte-gigantesco-as-vesperas-de-decisao-sobre-juros/",
       "idioma": "pt",
-      "publicado_em": "2026-12-06T18:44:45+00:00",
+      "publicado_em": "2026-12-07T09:15:57+00:00",
       "sinal": 0,
-      "porque": "Muda o horário de negociação em Nova York, mas não muda juros nem lucros."
+      "porque": "Trump pressiona o Fed por um corte grande de juros, mas a decisão é do Fed, e a pressão política também gera incerteza."
+    },
+    {
+      "regiao": "eua",
+      "fonte": "MarketWatch",
+      "titulo": "Buy any dip following the Fed meeting: The market has already done the central bank’s job, analyst says",
+      "link": "https://www.marketwatch.com/story/buy-any-dip-following-the-fed-meeting-the-market-has-already-done-the-central-banks-job-analyst-says-1104d813?mod=mw_rss_topstories",
+      "idioma": "en",
+      "publicado_em": "2026-12-07T15:51:00+00:00",
+      "sinal": 1,
+      "porque": "Um analista avalia que o mercado já fez o trabalho do Fed e vê espaço para recuperação depois da reunião."
+    },
+    {
+      "regiao": "brasil",
+      "fonte": "Investing.com Brasil",
+      "titulo": "Morgan Stanley fica otimista com ações antes da reunião do Fed",
+      "link": "https://br.investing.com/news/stock-market-news/morgan-stanley-fica-otimista-com-acoes-antes-da-reuniao-do-fed-93CH-2146878",
+      "idioma": "pt",
+      "publicado_em": "2026-12-07T12:34:38+00:00",
+      "sinal": 1,
+      "porque": "O Morgan Stanley ficou otimista com as ações antes da reunião do Fed."
+    },
+    {
+      "regiao": "eua",
+      "fonte": "MarketWatch",
+      "titulo": "What bitcoin’s worst two-day loss on record signals for the S&P 500’s next move",
+      "link": "https://www.marketwatch.com/story/what-bitcoins-worst-two-day-loss-on-record-signals-for-the-s-p-500s-next-move-d4a43e14?mod=mw_rss_topstories",
+      "idioma": "en",
+      "publicado_em": "2026-12-07T12:23:00+00:00",
+      "sinal": -1,
+      "porque": "A pior queda de dois dias do bitcoin mostra apetite por risco menor, o que costuma respingar nas bolsas."
     },
     {
       "regiao": "brasil",
@@ -100,42 +190,107 @@
       "idioma": "pt",
       "publicado_em": "2026-12-06T13:25:48+00:00",
       "sinal": 0,
-      "porque": "Indica que a queda das criptomoedas não deve contaminar os títulos americanos: sem efeito extra."
+      "porque": "A queda das criptomoedas não deve afetar os títulos do Tesouro americano: efeito neutro nos juros."
+    },
+    {
+      "regiao": "brasil",
+      "fonte": "Investing.com Brasil",
+      "titulo": "Bolsas asiáticas recuam com preocupações sobre IA e perspectivas do Fed",
+      "link": "https://br.investing.com/news/stock-market-news/bolsas-asiaticas-recuam-com-preocupacoes-sobre-ia-e-perspectivas-do-fed-2146499",
+      "idioma": "pt",
+      "publicado_em": "2026-12-07T03:25:05+00:00",
+      "sinal": -1,
+      "porque": "As bolsas da Ásia caíram pelas mesmas preocupações com IA e Fed que pesam em Nova York."
+    },
+    {
+      "regiao": "brasil",
+      "fonte": "InfoMoney",
+      "titulo": "Dow Jones Futuro cai no início de semana marcada por decisão do Fed",
+      "link": "https://www.infomoney.com.br/mercados/dow-jones-futuro-cai-no-inicio-de-semana-marcada-por-decisao-do-fed/",
+      "idioma": "pt",
+      "publicado_em": "2026-12-07T08:29:00+00:00",
+      "sinal": -1,
+      "porque": "O Dow Jones futuro em queda mostra cautela em Nova York numa semana de decisão do Fed."
     },
     {
       "regiao": "eua",
       "fonte": "MarketWatch",
-      "titulo": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.",
-      "link": "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263?mod=mw_rss_topstories",
+      "titulo": "Goldman Sachs says the next big AI winners won’t be tech stocks. Look at these sectors instead.",
+      "link": "https://www.marketwatch.com/story/goldman-sachs-says-the-next-big-ai-winners-wont-be-tech-stocks-look-at-these-sectors-instead-1160b4d6?mod=mw_rss_topstories",
       "idioma": "en",
-      "publicado_em": "2026-12-06T12:00:00+00:00",
-      "sinal": 0,
-      "porque": "Lucro recorde esperado ajuda, mas o histórico de previsões otimistas demais pede cautela: efeito misto."
+      "publicado_em": "2026-12-07T10:38:00+00:00",
+      "sinal": -1,
+      "porque": "O Goldman Sachs diz que os próximos vencedores da IA não serão as ações de tecnologia, o que tira brilho do Nasdaq."
     },
     {
       "regiao": "europa",
       "fonte": "CNBC Europe",
-      "titulo": "AI is changing the labor market — even if it’s not killing jobs",
-      "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+      "titulo": "Wall Street is no longer going to sleep. What does that mean for global investors?",
+      "link": "https://www.cnbc.com/2026/12/07/nasdaq-nyse-arca-23-5-trading-impact.html",
       "idioma": "en",
-      "publicado_em": "2026-12-05T13:00:01+00:00",
+      "publicado_em": "2026-12-07T04:36:05+00:00",
       "sinal": 0,
-      "porque": "A IA muda o mercado de trabalho sem destruir empregos: efeito misto para o payroll."
+      "porque": "Wall Street passa a negociar quase o dia todo: muda o funcionamento do mercado, sem direção clara para os preços."
     }
   ],
   "descartadas": [
+    "https://www.moneytimes.com.br/dolar-7-12-26-lils/",
+    "https://br.investing.com/news/stock-market-news/titulos-da-whirlpool-atingem-minimas-historicas-com-acoes-no-menor-nivel-em-17-anos-93CH-2147386",
+    "https://www.moneytimes.com.br/governo-quer-tributar-lci-lca-e-demais-titulos-incentivados-com-iof-equivalente-a-5-de-ir-jcav/",
+    "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/cobranca-de-iof-sobre-titulos-isentos-pode-encarecer-credito-para-empresas-dizem-analistas.shtml",
+    "https://br.investing.com/news/economy-news/governo-editara-decreto-para-cobrar-iof-sobre-titulos-atualmente-isentos-2147382",
+    "https://www.moneytimes.com.br/ouro-7-12-26-lils/",
+    "https://www.infomoney.com.br/onde-investir/governo-confirma-iof-sobre-titulos-isentos-de-imposto-de-renda-como-lci-e-lca/",
+    "https://www.infomoney.com.br/politica/ajuste-fiscal-governo-propoe-limitar-expansao-dos-gastos-a-18-acima-da-inflacao/",
+    "https://br.investing.com/news/stock-market-news/empresas-de-data-centers-voltam-ao-mercado-de-junk-bonds-com-us-67-bilhoes-2147342",
+    "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/novo-pacote-de-ajuste-do-governo-inclui-cobranca-de-iof-sobre-titulos-como-lca-e-lci.shtml",
+    "https://www.moneytimes.com.br/europa-7-12-26-lils/",
+    "https://br.investing.com/news/economy-news/futuro-economistachefe-do-bce-pede-inflacao-sem-preocupacoes-2147303",
+    "https://br.investing.com/news/economy-news/acoes-europeias-recuam-com-quedas-da-renk-e-da-vestas-e-foco-no-fed-2147301",
+    "https://br.investing.com/news/stock-market-news/audi-cortara-mais-12500-empregos-nos-proximos-anos-diz-midia-alema-2147239",
+    "https://www.infomoney.com.br/economia/xp-cortes-na-selic-a-partir-de-junho-de-2027/",
+    "https://www.infomoney.com.br/politica/tarcisio-preve-crescimento-do-pib-perto-de-zero-em-2027-e-inflacao-de-55-a-6/",
+    "https://www.moneytimes.com.br/dolar-intradia-7-12-26-lils/",
+    "https://br.investing.com/news/sec-filings/biorestorative-therapies-recebe-aviso-da-nasdaq-por-atraso-em-relatorios-financeiros-93CH-2147027",
+    "https://br.investing.com/news/stock-market-news/acoes-da-coreweave-caem-apos-registro-de-oferta-mista-de-titulos-93CH-2146960",
+    "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-eleva-previsao-da-inflacao-para-518-em-2026",
+    "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-perto-da-estabilidade-com-investidores-a-espera-de-pec-do-ajuste-fiscal.shtml",
+    "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-071222026/",
+    "https://br.investing.com/news/forex-news/dolar-oscila-perto-da-estabilidade-com-mercado-a-espera-de-nova-proposta-fiscal-2146849",
+    "https://br.investing.com/news/sec-filings/azio-ai-holdings-recebe-notificacao-da-nasdaq-por-preco-minimo-de-acao-93CH-2146847",
+    "https://br.investing.com/news/economy-news/expectativas-para-inflacao-sobem-no-focus-mercado-ve-crescimento-menor-em-2027-2146785",
+    "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/economistas-aumentam-previsao-da-inflacao-neste-ano-e-reduzem-a-do-pib-em-2027.shtml",
+    "https://www.moneytimes.com.br/inflacao-para-2027-sobe-pela-oitava-vez-consecutiva-confira-o-focus-desta-segunda-feira-7-jcav/",
+    "https://www.infomoney.com.br/economia/boletim-focus-projecoes-macroeconomicas-07122026/",
+    "https://www.theguardian.com/business/2026/dec/07/gen-z-dating-economy-inflation",
+    "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-07122026/",
+    "https://www.moneytimes.com.br/novo-pacote-fiscal-mexe-com-os-mercados-as-vesperas-da-ultima-super-quarta-ibovespa-em-dolar-sobe-nesta-segunda-feira-7-jcav/",
+    "https://br.investing.com/news/forex-news/libra-sobe-levemente-enquanto-dolar-recua-antes-do-fed-2146670",
+    "https://www.moneytimes.com.br/wef-ia-e-o-que-mais-vai-criar-e-deslocar-empregos-ate-2032-rens/",
+    "https://www.infomoney.com.br/mercados/minidolar-hoje-futuro-do-dolar-wdof27-07122026/",
+    "https://www.investing.com/news/forex-news/german-yields-largely-steady-ahead-of-central-bank-gauntlet-5070266",
+    "https://www.moneytimes.com.br/agenda-economica-o-que-pode-mexer-com-bolsa-dolar-nesta-segunda-feira-mlem/",
+    "https://br.investing.com/news/stock-market-news/boj-deve-elevar-juros-em-dezembro-mas-com-cautela-nos-proximos-passos-93CH-2146595",
+    "https://br.investing.com/news/stock-market-news/bce-deve-elevar-juros-novamente-diz-moulin-93CH-2146593",
+    "https://www.infomoney.com.br/onde-investir/ia-volta-a-assustar-wall-street-as-acoes-internacionais-mais-indicadas-para-dezembro/",
+    "https://br.investing.com/news/stock-market-news/australia--acoes-fecharam-o-pregao-em-queda-e-o-indice-spasx-200-recuou-022-2146527",
+    "https://www.theguardian.com/business/2026/dec/07/biggest-uk-employers-jobs-market-slowdown-concerns-economy",
+    "https://br.investing.com/news/stock-market-news/por-que-as-acoes-da-dr-reddys-laboratories-estao-subindo-hoje-93CH-2146512",
+    "https://br.investing.com/news/forex-news/moedas-asiaticas-divididas-enquanto-dolar-se-mantem-perto-das-maximas-do-ano-2146506",
+    "https://br.investing.com/news/economy-news/previa-do-rba-de-dezembro-manutencao-dos-juros-e-esperada-2146494",
+    "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+    "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/construtoras-freiam-lancamentos-de-imoveis-para-2027-com-juros-altos-cambio-e-falta-de-mao-de-obra.shtml",
+    "https://br.investing.com/news/stock-market-news/64-e-nova-maxima-a-acao-escolhida-pela-ia-que-ignorou-o-choque-do-relatorio-de-empregos-2146488",
+    "https://br.investing.com/news/commodities-news/ouro-sobe-pelo-quarto-dia-consecutivo-antes-da-reuniao-do-fed-2146478",
+    "https://www.infomoney.com.br/mercados/calendario-economico-decisao-de-juros-no-brasil-e-nos-eua-e-destaque-da-semana/",
+    "https://br.investing.com/news/economy-news/moulin-do-bce-diz-que-alta-de-juros-em-dezembro-e-provavelmente-necessaria-2146451",
+    "https://www.infomoney.com.br/mercados/wall-street-bolsas-americanas-pregao-23-horas-negociacao/",
     "https://www.infomoney.com.br/economia/ia-e-o-que-mais-vai-criar-e-deslocar-empregos-ate-2032-diz-forum-economico-mundial/",
     "https://www.infomoney.com.br/mundo/trump-os-eua-nao-precisam-de-um-pequeno-corte-de-juros-mas-de-um-gigante/",
+    "https://br.investing.com/news/most-popular-news/trump-exige-corte-gigante-de-juros-e-culpa-o-fed-pelo-mercado-imobiliario-2146419",
+    "https://www.moneytimes.com.br/a-ultima-superquarta-do-ano-chegou-copom-fed-e-ipca-dominam-a-agenda-da-semana-jcav/",
+    "https://www.moneytimes.com.br/banco-do-japao-informou-ao-governo-que-planeja-elevar-juros-na-proxima-semana-diz-agencia/",
     "https://www.moneytimes.com.br/trabuco-nao-basta-c6-bank-ve-dolar-a-r-6-em-2027-e-alerta-para-risco-de-disparada-maior-lils/",
-    "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/wall-street-se-prepara-para-virar-a-noite-com-negociacoes-de-acoes.shtml",
-    "https://www.infomoney.com.br/economia/economia-fraca-inflacao-cortes-selic-2027/",
-    "https://www.moneytimes.com.br/pib-acende-alerta-de-recessao-no-brasil-e-bc-pode-ter-pouco-espaco-para-cortar-juros-em-2027/",
-    "https://br.investing.com/news/stock-market-news/banco-do-japao-informa-governo-sobre-planos-de-elevar-juros-a-15-2146380",
-    "https://www.infomoney.com.br/business/global/americanos-mais-velhos-aproveitam-dolar-forte-e-aumentam-compras-de-luxo-na-europa/",
-    "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
-    "https://www.infomoney.com.br/economia/economistas-alertam-que-choques-de-precos-devem-levar-inflacao-ao-pico-de-quatro-anos/",
-    "https://www.moneytimes.com.br/choques-de-precos-em-serie-devem-levar-inflacao-a-pico-em-quatro-anos-rens/",
-    "https://www.marketwatch.com/story/these-big-stocks-have-enticing-dividend-yields-but-are-those-payouts-safe-a5be4526?mod=mw_rss_topstories",
-    "https://www.infomoney.com.br/onde-investir/previdencia-acoes-bolsa-juros-elevados/"
+    "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/wall-street-se-prepara-para-virar-a-noite-com-negociacoes-de-acoes.shtml"
   ]
 }
