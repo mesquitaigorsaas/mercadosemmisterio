@@ -1,26 +1,36 @@
 {
-  "data": "2026-12-10",
-  "escritoEm": "2026-12-10T22:29:19.943Z",
-  "titulo": "Fed mais duro e inflação teimosa derrubam Wall Street em 3%",
+  "data": "2026-12-11",
+  "escritoEm": "2026-12-11T13:36:15.265Z",
+  "titulo": "Medo da IA e do Fed derruba a tecnologia, e a venda continua",
   "paragrafos": [
-    "O tema do dia é a reação ao Fed, que subiu os juros na quarta e indicou novas altas no ano que vem. Nesta quinta, Dow Jones, S&P 500 e Nasdaq caíram 3%, com medo de juros altos por mais tempo e dúvidas sobre a inteligência artificial [1][2]. O mercado passou a ver um Fed mais duro [3][18], e economistas discutem quantas altas ainda virão, não quando haverá cortes [4][19][20]. Isso importa para o Nasdaq porque juros mais altos encarecem o dinheiro e reduzem o valor das empresas de tecnologia, que dependem de lucros no futuro. O dólar subiu no mundo e chegou à máxima em 21 meses [9], e até Trump culpou o Fed pelo tombo da bolsa [10].",
-    "A inflação de novembro também pesou: desacelerou no mês, mas acumula 3,7% em 12 meses [5][6], segue alta [7] e reforçou as apostas em mais juros [8]. Na tecnologia, a Nvidia expõe riscos crescentes e alerta para multas relevantes [14][15], há dúvidas sobre o dinheiro da IA [11][16] e a curva de juros achatando acende alerta de recessão [12]. No lado político, Trump volta a criticar o Fed [22][23], mas a alta de juros mostra um banco central menos sensível a ele [21]. Os alívios: análises de que a alta da bolsa pode sobreviver ao Fed [25], rendimentos globais ainda perto das mínimas de meses [26] e um aumento dos pedidos de seguro-desemprego [27].",
-    "Nos dados oficiais, o payroll de nov/2026 (preliminar, divulgado em 04/12/2026) mostrou -6 mil vagas, bem abaixo da média de +111 mil dos 3 meses anteriores, mas o desemprego caiu para 4,0% (antes 4,1%) e o salário médio por hora subiu +0,21% no mês (+2,97% em 12 meses). A inflação ao consumidor (CPI) está em 3,73% em 12 meses (nov/2026), acima da meta de 2% do Fed: estamos na fase de inflação, em que emprego forte vota contra o Nasdaq (mais juros) e emprego fraco vota a favor. Por isso o payroll fraco vota a favor, e o desemprego em queda e a inflação alta votam contra. Os juros do Treasury de 2 anos caíram para 4,78% (antes 4,83%) e os de 10 anos para 4,92% (antes 5,01%) em 09/12/2026, e o Nasdaq 100 fechou nesse dia em 26.852,44 pontos (+0,60%): esses votos a favor são de antes do tombo desta quinta, que ainda não aparece nos dados oficiais."
+    "O tema do dia é a forte queda de Wall Street na quinta, que caiu cerca de 3% com temores sobre a inteligência artificial e a perspectiva de mais altas de juros [1][3]. A venda foi ampla: quase nenhuma ação subiu [5], e investidores saíram da tecnologia e correram para os títulos [2]. Nesta sexta, os futuros americanos seguem em queda pelos mesmos motivos [7] e a onda de vendas em tecnologia continua [6]. Isso importa para o Nasdaq porque ele é cheio de empresas de tecnologia e IA, que dependem de dinheiro barato e de confiança no futuro: com juros mais altos e dúvidas sobre como a IA será financiada, essas ações são as primeiras a cair.",
+    "Os outros temas reforçam o quadro. Cresce a preocupação com o crédito ligado à IA e com o risco de recessão após as altas de juros do Fed [8][9][12], há dúvidas sobre os riscos da Nvidia [10] e um projeto de data center de IA foi suspenso por dificuldades financeiras [11]. O dólar renovou máxima em 21 meses no mundo [13], o ouro recuou com as apostas no Fed [15], e as bolsas da Ásia e da Europa também caíram [16][17][18]. Há alívios: análises de que a alta das ações deve sobreviver à alta de juros [22] e de que as dúvidas sobre o IPO da Anthropic estão diminuindo [23]. Trump voltou a criticar o Fed [24][25][26], mas isso não muda os juros de imediato.",
+    "Nos dados oficiais, a economia está na fase de inflação: o CPI de nov/2026 ficou em 3,73% em 12 meses, acima da meta de 2% do Fed, o que vota contra o Nasdaq. Nessa fase, emprego forte é ruim (mais juros) e emprego fraco é bom. O payroll de nov/2026 mostrou -6 mil vagas (preliminar, divulgado em 04/12/2026), bem abaixo da média de +111 mil dos 3 meses anteriores: emprego esfriando, o que ajuda. Já o desemprego caiu para 4,0% (antes 4,1%), sinal de emprego forte, que pesa. O salário médio subiu +0,21% no mês (+2,97% em 12 meses), ritmo neutro. Os juros do Treasury caíram em 09/12/2026: o de 2 anos para 4,78% (antes 4,83%) e o de 10 anos para 4,92% (antes 5,01%), o que favorece a tecnologia. Mas o Nasdaq 100 fechou em 25.980,12 pontos em 10/12/2026, com -3,25% no dia, mostrando o humor negativo."
   ],
   "espera": [
-    "As pistas oficiais para o próximo payroll apontam para emprego ainda firme. O ADP de nov/2026 mostrou +76 mil vagas privadas, perto da média de +63 mil dos 3 meses anteriores, sem mudar o quadro. Os pedidos de seguro-desemprego subiram para 193 mil na semana até 05/12/2026, perto da média de 4 semanas de 191,8 mil, dentro do normal. Os pedidos contínuos caíram para 1,661 milhão (semana até 28/11/2026, ante 1,693 milhão 4 semanas antes) e as vagas abertas (JOLTS) subiram para 7,74 milhões em out/2026 (antes 7,53 milhões), dois sinais de emprego forte. A data do próximo payroll ainda não aparece nos dados oficiais coletados; ele costuma sair às 8h30 de Nova York.",
-    "Com a inflação alta e um Fed que já fala em novas altas, um payroll forte tenderia a reforçar a ideia de juros altos por mais tempo e pesar ainda mais no Nasdaq; um payroll fraco, como o último, tenderia a aliviar a pressão por juros e ajudar. Até lá, o mercado vai acompanhar os novos pedidos semanais de seguro-desemprego, os desdobramentos da Nvidia e cada nova fala de dirigentes do Fed. Este resumo é refeito todos os dias."
+    "As pistas oficiais para o próximo payroll apontam para emprego ainda firme. O ADP de nov/2026 mostrou +76 mil vagas privadas, perto da média de +63 mil dos 3 meses anteriores, sem mudar o quadro. Os pedidos de seguro-desemprego ficaram em 193 mil na semana até 05/12/2026, perto da média de 4 semanas de 191,8 mil, dentro do normal. Os pedidos contínuos caíram para 1,661 milhão (semana até 28/11/2026, ante 1,693 milhão 4 semanas antes) e as vagas abertas (JOLTS) subiram para 7,74 milhões em out/2026 (antes 7,53 milhões), dois sinais de emprego forte. A data do próximo payroll ainda não aparece nos dados oficiais coletados; ele costuma sair às 8h30 de Nova York.",
+    "Com a inflação alta e um Fed que acaba de subir os juros, um payroll forte tenderia a reforçar a ideia de juros altos por mais tempo e pesar ainda mais no Nasdaq; um payroll fraco, como o último, tenderia a aliviar a pressão por juros e ajudar. Até lá, o mercado vai acompanhar os novos pedidos semanais de seguro-desemprego, as notícias sobre o financiamento da IA e os sinais do Fed. Este resumo é refeito todos os dias."
   ],
   "manchetes": [
     {
       "regiao": "brasil",
-      "fonte": "InfoMoney",
-      "titulo": "Dow Jones, S&P 500 e Nasdaq caem 3% com temores com IA e visão sobre juros altos",
-      "link": "https://www.infomoney.com.br/mercados/dow-jones-sp-500-e-nasdaq-caem-3-com-temores-com-ia-e-visao-sobre-juros-altos/",
+      "fonte": "Investing.com Brasil",
+      "titulo": "Wall Street tomba cerca de 3% com temores sobre IA e perspectiva de mais altas de juros",
+      "link": "https://br.investing.com/news/economy-news/wall-st-registra-forte-queda-com-temores-sobre-iae-mercado-ve-mais-altas-de-juros-2151364",
       "idioma": "pt",
-      "publicado_em": "2026-12-10T21:20:19+00:00",
+      "publicado_em": "2026-12-10T22:21:19+00:00",
       "sinal": -1,
-      "porque": "As três bolsas de Nova York caíram forte, com medo de juros altos e dúvidas sobre a inteligência artificial: pesa direto no Nasdaq."
+      "porque": "Queda forte das bolsas de Nova York por medo da IA e de mais juros: ruim para o Nasdaq."
+    },
+    {
+      "regiao": "eua",
+      "fonte": "Investing.com",
+      "titulo": "Global bonds surge as AI financing rout sends investors fleeing tech",
+      "link": "https://www.investing.com/news/forex-news/global-bonds-surge-as-ai-financing-rout-sends-investors-fleeing-tech-5081097",
+      "idioma": "en",
+      "publicado_em": "2026-12-11T06:09:07+00:00",
+      "sinal": -1,
+      "porque": "Investidores fugindo das ações de tecnologia para os títulos: pesa no Nasdaq."
     },
     {
       "regiao": "brasil",
@@ -30,57 +40,7 @@
       "idioma": "pt",
       "publicado_em": "2026-12-10T22:10:45+00:00",
       "sinal": -1,
-      "porque": "Queda forte em Wall Street por causa de um Fed mais duro no ano que vem: ruim para as ações de tecnologia."
-    },
-    {
-      "regiao": "brasil",
-      "fonte": "Investing.com Brasil",
-      "titulo": "Juros nos EUA: Mercado reavalia decisão do Fed e vê cenário mais hawkish para 2027",
-      "link": "https://br.investing.com/news/economic-indicators/juros-nos-eua-mercado-reavalia-decisao-do-fed-e-ve-cenario-mais-hawkish-para-2027-2150937",
-      "idioma": "pt",
-      "publicado_em": "2026-12-10T14:28:36+00:00",
-      "sinal": -1,
-      "porque": "O mercado passou a enxergar um Fed mais duro no ano que vem, o que significa juros altos por mais tempo."
-    },
-    {
-      "regiao": "eua",
-      "fonte": "MarketWatch",
-      "titulo": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.",
-      "link": "https://www.marketwatch.com/story/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference-516939e6?mod=mw_rss_topstories",
-      "idioma": "en",
-      "publicado_em": "2026-12-10T10:09:00+00:00",
-      "sinal": -1,
-      "porque": "Economistas discutem quantas altas de juros ainda virão, não se haverá cortes: sinal de aperto, ruim para o Nasdaq."
-    },
-    {
-      "regiao": "brasil",
-      "fonte": "Money Times",
-      "titulo": "CPI: Inflação dos EUA desacelera em novembro, mas acumula alta de 3,7% em 12 meses",
-      "link": "https://www.moneytimes.com.br/cpi-inflacao-dos-eua-desacelera-em-novembro-mas-acumula-alta-de-37-em-12-meses-jcav/",
-      "idioma": "pt",
-      "publicado_em": "2026-12-10T13:42:04+00:00",
-      "sinal": 0,
-      "porque": "A inflação desacelerou no mês, mas segue alta em 12 meses: notícia mista."
-    },
-    {
-      "regiao": "brasil",
-      "fonte": "InfoMoney",
-      "titulo": "CPI: EUA têm deflação de 0,1% em novembro, em linha com o esperado",
-      "link": "https://www.infomoney.com.br/economia/inflacao-ao-consumidor-cpi-dos-eua-novembro-2026/",
-      "idioma": "pt",
-      "publicado_em": "2026-12-10T13:31:19+00:00",
-      "sinal": 0,
-      "porque": "Preços caíram no mês, mas em linha com o esperado: não muda muito o quadro."
-    },
-    {
-      "regiao": "brasil",
-      "fonte": "Folha Mercado",
-      "titulo": "Inflação nos EUA segue alta apesar de queda dos preços ao consumidor em novembro",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/inflacao-nos-eua-segue-alta-apesar-de-queda-dos-precos-ao-consumidor-em-novembro.shtml",
-      "idioma": "pt",
-      "publicado_em": "2026-12-10T15:06:00+00:00",
-      "sinal": -1,
-      "porque": "A inflação americana continua alta, o que mantém o Fed pressionado a segurar os juros em alta."
+      "porque": "Wall Street em queda com a visão de um Fed mais agressivo: juros altos pesam na tecnologia."
     },
     {
       "regiao": "brasil",
@@ -90,27 +50,37 @@
       "idioma": "pt",
       "publicado_em": "2026-12-10T14:49:21+00:00",
       "sinal": -1,
-      "porque": "Os dados de inflação reforçaram apostas em mais alta de juros e Wall Street abriu em baixa."
+      "porque": "Inflação reforçando apostas em alta de juros: ruim para o Nasdaq."
+    },
+    {
+      "regiao": "eua",
+      "fonte": "MarketWatch",
+      "titulo": "A ‘buyers strike’ has gripped Wall Street. Only 29 S&P 500 stocks rose in Thursday’s selloff.",
+      "link": "https://www.marketwatch.com/story/a-buyers-strike-has-gripped-wall-street-only-29-s-p-500-stocks-rose-in-thursdays-selloff-938b7a5f?mod=mw_rss_topstories",
+      "idioma": "en",
+      "publicado_em": "2026-12-11T12:52:00+00:00",
+      "sinal": -1,
+      "porque": "Quase nenhuma ação subiu na queda de quinta: sinal de mercado sem compradores."
+    },
+    {
+      "regiao": "europa",
+      "fonte": "Euronews",
+      "titulo": "Further sell-off in tech stocks as anxiety grows over the future of AI",
+      "link": "https://www.euronews.com/2026/12/11/further-sell-off-in-tech-stocks-as-anxiety-grows-over-the-future-of-ai",
+      "idioma": "en",
+      "publicado_em": "2026-12-11T07:18:53+00:00",
+      "sinal": -1,
+      "porque": "Nova onda de vendas em tecnologia por ansiedade com a IA: desfavorável ao Nasdaq."
     },
     {
       "regiao": "brasil",
-      "fonte": "InfoMoney",
-      "titulo": "Dólar sobe globalmente e DXY renova máxima em 21 meses com visão de juros mais altos",
-      "link": "https://www.infomoney.com.br/mercados/dolar-sobe-globalmente-e-dxy-renova-maxima-em-21-meses-com-visao-de-juros-mais-altos/",
+      "fonte": "Investing.com Brasil",
+      "titulo": "Futuros de ações dos EUA caem com preocupações sobre IA e juros",
+      "link": "https://br.investing.com/news/stock-market-news/futuros-de-acoes-dos-eua-caem-com-preocupacoes-sobre-ia-e-juros-2151545",
       "idioma": "pt",
-      "publicado_em": "2026-12-10T21:48:13+00:00",
+      "publicado_em": "2026-12-11T01:06:50+00:00",
       "sinal": -1,
-      "porque": "Dólar forte no mundo por causa de juros mais altos nos EUA costuma pesar nas ações de tecnologia."
-    },
-    {
-      "regiao": "brasil",
-      "fonte": "InfoMoney",
-      "titulo": "Trump: Fed acabou de fazer o mercado de ações cair 1.500 pontos, ou US$ 2,3 trilhões",
-      "link": "https://www.infomoney.com.br/mercados/trump-fed-acabou-de-fazer-o-mercado-de-acoes-cair-1-500-pontos-ou-us-23-trilhoes/",
-      "idioma": "pt",
-      "publicado_em": "2026-12-10T20:01:04+00:00",
-      "sinal": -1,
-      "porque": "Trump culpa o Fed pela queda forte da bolsa: confirma o tamanho do tombo e aumenta o ruído político."
+      "porque": "Futuros de Nova York em queda por IA e juros: o dia começa pressionado."
     },
     {
       "regiao": "eua",
@@ -120,7 +90,7 @@
       "idioma": "en",
       "publicado_em": "2026-12-10T21:39:00+00:00",
       "sinal": -1,
-      "porque": "Questiona se o Fed exagerou na alta de juros e aponta rachaduras na dívida ligada à IA: risco para as techs."
+      "porque": "Sinais de rachaduras na dívida ligada à IA e no crédito de risco após a alta de juros: preocupa."
     },
     {
       "regiao": "eua",
@@ -130,17 +100,7 @@
       "idioma": "en",
       "publicado_em": "2026-12-10T19:03:00+00:00",
       "sinal": -1,
-      "porque": "Curva de juros achatando de novo pode ser alerta de recessão: ruim para o humor da bolsa."
-    },
-    {
-      "regiao": "eua",
-      "fonte": "MarketWatch",
-      "titulo": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
-      "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
-      "idioma": "en",
-      "publicado_em": "2026-12-10T19:21:00+00:00",
-      "sinal": -1,
-      "porque": "A guerra com o Irã encarece a vida e as altas de juros do Fed podem piorar a situação: pressão sobre a economia."
+      "porque": "Altas de juros achatando a curva e levantando o risco de recessão: ruim para ações."
     },
     {
       "regiao": "eua",
@@ -150,17 +110,7 @@
       "idioma": "en",
       "publicado_em": "2026-12-10T16:39:00+00:00",
       "sinal": -1,
-      "porque": "O relatório trimestral da Nvidia expõe riscos crescentes e divide Wall Street: pesa sobre uma das maiores do Nasdaq."
-    },
-    {
-      "regiao": "brasil",
-      "fonte": "Investing.com Brasil",
-      "titulo": "Nvidia alerta para multas \"relevantes\"; CPI dos EUA em foco",
-      "link": "https://br.investing.com/news/economy-news/nvidia-alerta-para-multas-relevantes-cpi-dos-eua-em-foco-2150424",
-      "idioma": "pt",
-      "publicado_em": "2026-12-10T09:04:58+00:00",
-      "sinal": -1,
-      "porque": "A Nvidia alerta para multas relevantes: problema para uma das maiores empresas do Nasdaq."
+      "porque": "Riscos crescentes na Nvidia, uma das maiores do Nasdaq: dúvida pesa no índice."
     },
     {
       "regiao": "brasil",
@@ -170,87 +120,107 @@
       "idioma": "pt",
       "publicado_em": "2026-12-10T20:42:03+00:00",
       "sinal": -1,
-      "porque": "Obra de data center para a Anthropic parada por dificuldades financeiras: sinal de aperto no dinheiro da IA."
-    },
-    {
-      "regiao": "brasil",
-      "fonte": "Investing.com Brasil",
-      "titulo": "Ações europeias recuam com Fed hawkish e riscos da Nvidia",
-      "link": "https://br.investing.com/news/stock-market-news/acoes-europeias-recuam-com-fed-hawkish-e-riscos-da-nvidia-2150378",
-      "idioma": "pt",
-      "publicado_em": "2026-12-10T08:04:54+00:00",
-      "sinal": -1,
-      "porque": "Bolsas europeias caem com Fed duro e riscos da Nvidia: o mau humor é global."
-    },
-    {
-      "regiao": "brasil",
-      "fonte": "InfoMoney",
-      "titulo": "Dow Jones Futuro cai após Fed indicar novas altas de juros em 2027",
-      "link": "https://www.infomoney.com.br/mercados/dow-jones-futuro-cai-apos-fed-indicar-novas-altas-de-juros-em-2027/",
-      "idioma": "pt",
-      "publicado_em": "2026-12-10T08:52:20+00:00",
-      "sinal": -1,
-      "porque": "O Fed indicou novas altas de juros no ano que vem e os futuros de Nova York caíram."
-    },
-    {
-      "regiao": "brasil",
-      "fonte": "Folha Mercado",
-      "titulo": "Bancos esperam mais aumentos dos juros nos EUA no próximo ano",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/bancos-esperam-mais-aumentos-dos-juros-nos-eua-no-proximo-ano.shtml",
-      "idioma": "pt",
-      "publicado_em": "2026-12-10T11:05:00+00:00",
-      "sinal": -1,
-      "porque": "Bancos esperam mais altas de juros nos EUA no ano que vem: juros altos por mais tempo."
-    },
-    {
-      "regiao": "brasil",
-      "fonte": "Investing.com Brasil",
-      "titulo": "UBS vê risco crescente de altas antecipadas de juros pelo Fed após projeções hawkish",
-      "link": "https://br.investing.com/news/economy-news/ubs-ve-risco-crescente-de-altas-antecipadas-de-juros-pelo-fed-apos-projecoes-hawkish-2150450",
-      "idioma": "pt",
-      "publicado_em": "2026-12-10T09:43:34+00:00",
-      "sinal": -1,
-      "porque": "O UBS vê risco de o Fed subir juros antes do previsto: ruim para as ações de tecnologia."
-    },
-    {
-      "regiao": "brasil",
-      "fonte": "InfoMoney",
-      "titulo": "Alta de juros pelo Fed mostra influência cada vez menor de Trump sobre banco central",
-      "link": "https://www.infomoney.com.br/economia/alta-de-juros-pelo-fed-mostra-influencia-cada-vez-menor-de-trump-sobre-banco-central/",
-      "idioma": "pt",
-      "publicado_em": "2026-12-10T13:30:43+00:00",
-      "sinal": 0,
-      "porque": "Mostra um Fed mais independente da pressão de Trump: dá credibilidade, mas também indica juros altos."
-    },
-    {
-      "regiao": "brasil",
-      "fonte": "Money Times",
-      "titulo": "Donald Trump volta a criticar alta de juros do Fed e diz que trabalha para evitar shutdown",
-      "link": "https://www.moneytimes.com.br/donald-trump-volta-a-criticar-alta-de-juros-do-fed-e-diz-que-trabalha-para-evitar-shutdown-mlem/",
-      "idioma": "pt",
-      "publicado_em": "2026-12-10T16:11:02+00:00",
-      "sinal": 0,
-      "porque": "Trump critica a alta de juros e tenta evitar paralisação do governo: pressão política sem efeito claro."
+      "porque": "Projeto de data center de IA suspenso por falta de dinheiro: reforça o medo sobre o financiamento da IA."
     },
     {
       "regiao": "europa",
       "fonte": "CNBC Europe",
-      "titulo": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
-      "link": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
+      "titulo": "Default risk: Private credit's $107 billion refinancing test looms as interest rates climb",
+      "link": "https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html",
       "idioma": "en",
-      "publicado_em": "2026-12-10T14:29:03+00:00",
-      "sinal": 0,
-      "porque": "Trump diz que o presidente do Fed não quer enfrentar a diretoria: ruído político, efeito incerto."
+      "publicado_em": "2026-12-11T12:03:29+00:00",
+      "sinal": -1,
+      "porque": "Crédito privado sob pressão com juros subindo: risco para o mercado americano."
+    },
+    {
+      "regiao": "brasil",
+      "fonte": "InfoMoney",
+      "titulo": "Dólar sobe globalmente e DXY renova máxima em 21 meses com visão de juros mais altos",
+      "link": "https://www.infomoney.com.br/mercados/dolar-sobe-globalmente-e-dxy-renova-maxima-em-21-meses-com-visao-de-juros-mais-altos/",
+      "idioma": "pt",
+      "publicado_em": "2026-12-10T21:48:13+00:00",
+      "sinal": -1,
+      "porque": "Dólar forte no mundo com visão de juros mais altos nos EUA: aperta as condições para as bolsas."
     },
     {
       "regiao": "brasil",
       "fonte": "Investing.com Brasil",
-      "titulo": "Warsh foi dovish, mas isso realmente importa?",
-      "link": "https://br.investing.com/news/economy-news/warsh-foi-dovish-mas-isso-realmente-importa-2150718",
+      "titulo": "Moedas asiáticas caem com dólar rumo à sétima alta semanal consecutiva",
+      "link": "https://br.investing.com/news/forex-news/moedas-asiaticas-caem-com-dolar-rumo-a-setima-alta-semanal-consecutiva-2151597",
       "idioma": "pt",
-      "publicado_em": "2026-12-10T12:43:58+00:00",
+      "publicado_em": "2026-12-11T03:51:25+00:00",
+      "sinal": -1,
+      "porque": "Dólar a caminho de mais uma alta semanal: sinal de juros altos nos EUA."
+    },
+    {
+      "regiao": "brasil",
+      "fonte": "Investing.com Brasil",
+      "titulo": "Ouro recua com inflação persistente nos EUA e apostas no Fed aumentam",
+      "link": "https://br.investing.com/news/stock-market-news/ouro-recua-com-inflacao-persistente-nos-eua-e-apostas-no-fed-aumentam-2151542",
+      "idioma": "pt",
+      "publicado_em": "2026-12-11T00:56:28+00:00",
+      "sinal": -1,
+      "porque": "Inflação persistente nos EUA aumentando apostas no Fed: mais juros, ruim para o Nasdaq."
+    },
+    {
+      "regiao": "brasil",
+      "fonte": "Money Times",
+      "titulo": "Bolsas da Ásia fecham em forte queda, pressionadas por ações de tecnologia e juros nos EUA",
+      "link": "https://www.moneytimes.com.br/bolsas-da-asia-fecham-em-forte-queda-pressionadas-por-acoes-de-tecnologia-e-juros-nos-eua-fets/",
+      "idioma": "pt",
+      "publicado_em": "2026-12-11T09:15:00+00:00",
+      "sinal": -1,
+      "porque": "Bolsas da Ásia caindo por tecnologia e juros nos EUA: o clima ruim se espalha."
+    },
+    {
+      "regiao": "brasil",
+      "fonte": "Investing.com Brasil",
+      "titulo": "Ações de chips europeus caem com temores do Fed e preocupações com IA",
+      "link": "https://br.investing.com/news/stock-market-news/acoes-de-chips-europeus-caem-com-temores-do-fed-e-preocupacoes-com-ia-2151703",
+      "idioma": "pt",
+      "publicado_em": "2026-12-11T08:34:41+00:00",
+      "sinal": -1,
+      "porque": "Chips europeus em queda por temores do Fed e da IA: mesmo tema que pesa no Nasdaq."
+    },
+    {
+      "regiao": "brasil",
+      "fonte": "InfoMoney",
+      "titulo": "Ações europeias caem após sinalização hawkish do Fed",
+      "link": "https://www.infomoney.com.br/mercados/acoes-europeias-caem-apos-sinalizacao-hawkish-do-fed/",
+      "idioma": "pt",
+      "publicado_em": "2026-12-10T18:40:09+00:00",
+      "sinal": -1,
+      "porque": "Europa em queda após sinal duro do Fed: confirma o peso do Fed nas bolsas."
+    },
+    {
+      "regiao": "eua",
+      "fonte": "MarketWatch",
+      "titulo": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+      "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+      "idioma": "en",
+      "publicado_em": "2026-12-10T19:21:00+00:00",
+      "sinal": -1,
+      "porque": "Custo da guerra com o Irã somado às altas de juros do Fed: pressão sobre o consumidor americano."
+    },
+    {
+      "regiao": "brasil",
+      "fonte": "Folha Mercado",
+      "titulo": "Inflação nos EUA segue alta apesar de queda dos preços ao consumidor em novembro",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/inflacao-nos-eua-segue-alta-apesar-de-queda-dos-precos-ao-consumidor-em-novembro.shtml",
+      "idioma": "pt",
+      "publicado_em": "2026-12-10T15:06:00+00:00",
       "sinal": 0,
-      "porque": "O tom do presidente do Fed foi mais brando, mas a própria notícia questiona se isso muda algo."
+      "porque": "Inflação americana ainda alta, mas com queda de preços no mês: sinal misto."
+    },
+    {
+      "regiao": "europa",
+      "fonte": "CNBC Europe",
+      "titulo": "Here's the inflation breakdown for November 2026 — in one chart",
+      "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
+      "idioma": "en",
+      "publicado_em": "2026-12-10T16:46:10+00:00",
+      "sinal": 0,
+      "porque": "Detalhamento da inflação de novembro nos EUA: informativo, sem direção clara."
     },
     {
       "regiao": "eua",
@@ -260,42 +230,93 @@
       "idioma": "en",
       "publicado_em": "2026-12-10T17:46:00+00:00",
       "sinal": 1,
-      "porque": "Análise de que a alta da bolsa deve sobreviver à nova alta de juros do Fed: um alívio."
-    },
-    {
-      "regiao": "eua",
-      "fonte": "Investing.com",
-      "titulo": "Global yields cling near multi-month lows as haven flows defy Fed hike",
-      "link": "https://www.investing.com/news/forex-news/global-yields-cling-near-multimonth-lows-as-haven-flows-defy-fed-hike-5078455",
-      "idioma": "en",
-      "publicado_em": "2026-12-10T09:15:39+00:00",
-      "sinal": 1,
-      "porque": "Rendimentos globais seguem perto das mínimas de meses mesmo com o Fed subindo juros: alívio para as ações."
+      "porque": "Visão de que a alta das ações deve sobreviver à alta de juros do Fed: alívio."
     },
     {
       "regiao": "brasil",
       "fonte": "InfoMoney",
-      "titulo": "Pedidos de auxílio-desemprego nos EUA sobem 12 mil, para 193 mil",
-      "link": "https://www.infomoney.com.br/economia/pedidos-de-auxilio-desemprego-nos-eua-sobem-12-mil-para-193-mil/",
+      "titulo": "Anthropic aguarda veredicto de Wall Street à medida que dúvidas pós-IPO diminuem",
+      "link": "https://www.infomoney.com.br/mercados/anthropic-aguarda-veredicto-de-wall-street-a-medida-que-duvidas-pos-ipo-diminuem/",
       "idioma": "pt",
-      "publicado_em": "2026-12-10T14:07:47+00:00",
+      "publicado_em": "2026-12-11T12:35:54+00:00",
       "sinal": 1,
-      "porque": "Mais pedidos de seguro-desemprego mostram emprego um pouco mais fraco; com inflação alta, isso alivia a pressão por juros."
+      "porque": "Dúvidas sobre o IPO da Anthropic diminuindo: notícia positiva para a tecnologia."
+    },
+    {
+      "regiao": "brasil",
+      "fonte": "InfoMoney",
+      "titulo": "Trump: Fed acabou de fazer o mercado de ações cair 1.500 pontos, ou US$ 2,3 trilhões",
+      "link": "https://www.infomoney.com.br/mercados/trump-fed-acabou-de-fazer-o-mercado-de-acoes-cair-1-500-pontos-ou-us-23-trilhoes/",
+      "idioma": "pt",
+      "publicado_em": "2026-12-10T20:01:04+00:00",
+      "sinal": 0,
+      "porque": "Trump culpando o Fed pela queda das bolsas: pressão política, sem efeito direto nos juros."
+    },
+    {
+      "regiao": "brasil",
+      "fonte": "Money Times",
+      "titulo": "Donald Trump volta a criticar alta de juros do Fed e diz que trabalha para evitar shutdown",
+      "link": "https://www.moneytimes.com.br/donald-trump-volta-a-criticar-alta-de-juros-do-fed-e-diz-que-trabalha-para-evitar-shutdown-mlem/",
+      "idioma": "pt",
+      "publicado_em": "2026-12-10T16:11:02+00:00",
+      "sinal": 0,
+      "porque": "Trump critica a alta de juros e diz trabalhar para evitar shutdown: efeito incerto."
+    },
+    {
+      "regiao": "europa",
+      "fonte": "CNBC Europe",
+      "titulo": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
+      "link": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
+      "idioma": "en",
+      "publicado_em": "2026-12-10T14:29:03+00:00",
+      "sinal": 0,
+      "porque": "Trump fala sobre o presidente do Fed, Warsh, e a diretoria: ruído político, efeito incerto."
     }
   ],
   "descartadas": [
+    "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inflacao-oficial-fica-em-036-em-novembro-puxada-por-alimentos",
+    "https://br.investing.com/news/company-news/goodvision-ai-estreia-na-nasdaq-apos-conclusao-de-acordo-spac-de-us-37-milhoes-93CH-2151968",
+    "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-em-queda-com-desvalorizacao-da-moeda-no-exterior.shtml",
+    "https://br.investing.com/news/economic-indicators/inflacao-ipca-do-brasil-sobe-036-em-novembro-acima-do-previsto-93CH-2151941",
+    "https://br.investing.com/news/forex-news/dolar-inicia-sessao-em-queda-ante-o-real-em-sintonia-com-o-exterior-2151921",
+    "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-11122026/",
+    "https://www.moneytimes.com.br/ipca-acelera-em-novembro-11-12-2026-jcav/",
+    "https://www.infomoney.com.br/onde-investir/taxacao-causara-corrida-a-titulos-isentos-e-credito-mais-caro-dizem-especialistas/",
+    "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/inflacao-acelera-a-036-com-alta-de-alimentos-em-novembro.shtml",
+    "https://www.infomoney.com.br/economia/ipca-inflacao-novembro-2026-dados-ibge/",
+    "https://www.euronews.com/2026/12/11/uk-economy-fails-to-grow-as-car-sales-fall-back-and-bank-of-england-weighs-another-rate-hi",
+    "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-11122026/",
+    "https://www.moneytimes.com.br/fiis-e-fiagros-entram-na-taxacao-de-5-sobre-titulos-antes-isentos-veja-o-que-muda-igdl/",
+    "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
+    "https://www.moneytimes.com.br/investidores-repercutem-votacao-do-pacote-fiscal-e-ipca-ibovespa-em-dolar-sobe-nesta-sexta-feira-10-jcav/",
+    "https://www.infomoney.com.br/mercados/minidolar-hoje-futuro-do-dolar-wdof27-11122026/",
+    "https://br.investing.com/news/economic-indicators/banco-da-inglaterra-preve-crescimento-modesto-e-inflacao-persistente-no-reino-unido-93CH-2151743",
+    "https://www.moneytimes.com.br/agenda-economica-o-que-mexe-com-bolsa-dolar-nesta-sexta-feira-mlem/",
+    "https://www.moneytimes.com.br/tempo-real-ibovespa-11-12-26-lils-davs/",
+    "https://www.infomoney.com.br/business/global/as-taxas-de-juros-altas-realmente-fazem-os-precos-cair/",
+    "https://br.investing.com/news/economic-indicators/inflacao-de-franca-cai-07-em-novembro-na-comparacao-mensal-93CH-2151685",
+    "https://br.investing.com/news/economic-indicators/inflacao-da-suecia-chega-a-19-em-novembro-perto-da-meta-do-banco-central-93CH-2151675",
+    "https://br.investing.com/news/forex-news/titulos-globais-disparam-enquanto-crise-de-financiamento-em-ia-afasta-investidores-do-setor-de-tecnologia-2151638",
+    "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
+    "https://br.investing.com/news/stock-market-news/australia--acoes-fecharam-o-pregao-em-queda-e-o-indice-spasx-200-recuou-244-2151618",
+    "https://br.investing.com/news/stock-market-news/50-48-46-as-escolhas-de-saude-da-ia-resistem-enquanto-as-acoes-caem-apos-o-cpi-2151609",
+    "https://br.investing.com/news/insider-trading-news/executivo-da-abbott-laboratories-vende-us-41-milhoes-em-acoes-93CH-2151601",
+    "https://br.investing.com/news/insider-trading-news/executivo-da-adp-brian-michaud-vende-us-386052-em-acoes-da-empresa-93CH-2151532",
+    "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-171-e-fecha-proximo-de-r-580-em-dia-de-aversao-ao-risco",
+    "https://br.investing.com/news/stock-market-news/kroger-e-investigada-por-uso-irregular-de-vistos-de-trabalho-estrangeiro-2151480",
     "https://br.investing.com/news/sec-filings/tigo-energy-recebe-notificacao-da-nasdaq-por-descumprimento-do-preco-minimo-de-oferta-93CH-2151446",
     "https://www.infomoney.com.br/mercados/taxas-dos-dis-fecham-com-variacoes-modestas-apos-decisoes-sobre-juros/",
     "https://br.investing.com/news/stock-market-news/ibovespa-fecha-em-queda-com-receios-fiscais-e-perspectivas-de-juros-elevados-2151362",
     "https://br.investing.com/news/sec-filings/papeis-da-bayview-acquisition-corp-sao-retirados-da-nasdaq-apos-voto-de-acionistas-93CH-2151415",
     "https://www.moneytimes.com.br/ibovespa-10-12-26-lils/",
+    "https://www.infomoney.com.br/mercados/dow-jones-sp-500-e-nasdaq-caem-3-com-temores-com-ia-e-visao-sobre-juros-altos/",
     "https://www.moneytimes.com.br/ouro-fecha-em-queda-de-147-com-expectativa-de-juros-mais-altos-pelo-fed-davs/",
     "https://www.moneytimes.com.br/dolar-10-12-26-lils/",
+    "https://www.bbc.co.uk/news/articles/cw143yg8x843o?at_medium=RSS&at_campaign=rss",
     "https://br.investing.com/news/stock-market-news/por-que-o-etf-vanguard-sp-500-esta-caindo-hoje-93CH-2151260",
     "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
     "https://br.investing.com/news/stock-market-news/por-que-o-spdr-sp-500-etf-trust-esta-caindo-hoje-93CH-2151251",
     "https://www.moneytimes.com.br/no-vermelho-ibovespa-perde-3-mil-pontos-com-pec-desidratada-e-tombo-de-wall-street/",
-    "https://www.infomoney.com.br/mercados/acoes-europeias-caem-apos-sinalizacao-hawkish-do-fed/",
     "https://br.investing.com/news/stock-market-news/reforma-de-capital-do-fed-bancos-menores-podem-ter-mais-alivio-que-gigantes-de-wall-street-2151227",
     "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
     "https://www.infomoney.com.br/minhas-financas/com-medo-do-futuro-jovens-querem-casa-carro-e-emprego-formal-aponta-estudo-da-visa/",
@@ -303,39 +324,9 @@
     "https://www.cnbc.com/2026/12/10/sullivan-power-insider-four-power-ai-stocks.html",
     "https://www.theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year",
     "https://www.moneytimes.com.br/europa-10-12-26-lils/",
-    "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
     "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/como-a-classe-media-ganha-dinheiro-com-os-juros-altos-no-brasil-e-tambem-sofre-com-eles.shtml",
     "https://www.infomoney.com.br/onde-investir/fim-dos-isentos-como-ficam-lci-lca-e-outros-titulos-com-novo-ir-de-5/",
     "https://www.moneytimes.com.br/wall-street-abertura-10-12-26-lils/",
-    "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/2027-e-um-ano-perdido-para-o-brasil-com-baixo-crescimento-e-alta-inflacao-diz-bofa.shtml",
-    "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabalho-temporario-nao-implica-perda-do-bolsa-familia-diz-ministro",
-    "https://www.moneytimes.com.br/panda-bonds-brasil-emite-45-bilhoes-de-iuanes-em-titulos-no-mercado-da-china-mlem/",
-    "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/brasil-emite-quase-r-4-bilhoes-em-titulos-no-mercado-da-china.shtml",
-    "https://www.infomoney.com.br/mercados/taxas-dos-dis-tem-quedas-leves-com-decisoes-sobre-juros-e-pacote-fiscal-no-foco/",
-    "https://www.infomoney.com.br/economia/brasil-emite-45-bi-de-iuanes-em-titulos-no-mercado-da-china/",
-    "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
-    "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
-    "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/tec/2026/12/hackers-atacam-sistema-do-seguro-desemprego-dos-eua-dados-da-nestle-e-de-aeroporto-em-singapura.shtml",
-    "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-em-alta-apos-aprovacao-de-projeto-fiscal-na-camara.shtml",
-    "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-10122026/",
-    "https://www.infomoney.com.br/economia/taxa-de-desemprego-na-ocde-fica-estavel-em-5-em-outubro-mas-recua-entre-jovens/",
-    "https://www.infomoney.com.br/mercados/china-sinaliza-cortes-de-juros-em-2027-e-promete-politica-fiscal-mais-proativa/",
-    "https://www.marketwatch.com/story/one-more-fed-rate-hike-or-three-todays-inflation-report-could-be-the-first-test-2977eb75?mod=mw_rss_topstories",
-    "https://www.infomoney.com.br/economia/alemanha-cpi-anual-desacelera-a-26-em-novembro-e-confirma-estimativa-preliminar/",
-    "https://www.infomoney.com.br/mercados/ibovespa-futuro-recua-apos-decisoes-de-juros-e-antes-de-inflacao-nos-eua/",
-    "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
-    "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html",
-    "https://br.investing.com/news/economic-indicators/inflacao-na-irlanda-recua-para-42-em-novembro-93CH-2150589",
-    "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-10122026/",
-    "https://www.investing.com/news/forex-news/rbnz-rate-hike-to-3-shifts-nzdaud-outlook-citi-says-93CH-5078735",
-    "https://www.moneytimes.com.br/apos-super-quarta-inflacao-americana-e-pacote-fiscal-dominam-as-atencoes-ibovespa-em-dolar-cai-nesta-quinta-feira-10/",
-    "https://www.infomoney.com.br/mercados/minidolar-hoje-futuro-do-dolar-wdof27-10122026/",
-    "https://www.infomoney.com.br/mercados/mercados-day-trade-hoje-analistas-10122026/",
-    "https://br.investing.com/news/economic-indicators/presidente-do-snb-descarta-altas-preventivas-de-juros-para-abrir-espaco-para-cortes-93CH-2150449",
-    "https://www.infomoney.com.br/mercados/mercados-repercutem-copom-fed-inflacao-eua-101222026/",
-    "https://br.investing.com/news/forex-news/rendimentos-globais-perto-de-minimas-de-meses-mesmo-apos-alta-do-fed-2150431",
-    "https://br.investing.com/news/economic-indicators/snb-preve-inflacao-elevada-e-crescimento-global-moderado-93CH-2150420",
-    "https://www.moneytimes.com.br/emprego-na-industria-cai-05-e-atinge-menor-nivel-em-dois-anos-fets/",
-    "https://br.investing.com/news/economic-indicators/inflacao-tcheca-se-mantem-estavel-em-24-em-novembro-93CH-2150383"
+    "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/2027-e-um-ano-perdido-para-o-brasil-com-baixo-crescimento-e-alta-inflacao-diz-bofa.shtml"
   ]
 }
