@@ -1,66 +1,66 @@
 {
-  "data": "2026-12-11",
-  "escritoEm": "2026-12-11T13:36:15.265Z",
-  "titulo": "Medo da IA e do Fed derruba a tecnologia, e a venda continua",
+  "data": "2026-12-12",
+  "escritoEm": "2026-12-12T11:21:57.195Z",
+  "titulo": "Fed fala em subir juros e medo da IA pesa na tecnologia",
   "paragrafos": [
-    "O tema do dia é a forte queda de Wall Street na quinta, que caiu cerca de 3% com temores sobre a inteligência artificial e a perspectiva de mais altas de juros [1][3]. A venda foi ampla: quase nenhuma ação subiu [5], e investidores saíram da tecnologia e correram para os títulos [2]. Nesta sexta, os futuros americanos seguem em queda pelos mesmos motivos [7] e a onda de vendas em tecnologia continua [6]. Isso importa para o Nasdaq porque ele é cheio de empresas de tecnologia e IA, que dependem de dinheiro barato e de confiança no futuro: com juros mais altos e dúvidas sobre como a IA será financiada, essas ações são as primeiras a cair.",
-    "Os outros temas reforçam o quadro. Cresce a preocupação com o crédito ligado à IA e com o risco de recessão após as altas de juros do Fed [8][9][12], há dúvidas sobre os riscos da Nvidia [10] e um projeto de data center de IA foi suspenso por dificuldades financeiras [11]. O dólar renovou máxima em 21 meses no mundo [13], o ouro recuou com as apostas no Fed [15], e as bolsas da Ásia e da Europa também caíram [16][17][18]. Há alívios: análises de que a alta das ações deve sobreviver à alta de juros [22] e de que as dúvidas sobre o IPO da Anthropic estão diminuindo [23]. Trump voltou a criticar o Fed [24][25][26], mas isso não muda os juros de imediato.",
-    "Nos dados oficiais, a economia está na fase de inflação: o CPI de nov/2026 ficou em 3,73% em 12 meses, acima da meta de 2% do Fed, o que vota contra o Nasdaq. Nessa fase, emprego forte é ruim (mais juros) e emprego fraco é bom. O payroll de nov/2026 mostrou -6 mil vagas (preliminar, divulgado em 04/12/2026), bem abaixo da média de +111 mil dos 3 meses anteriores: emprego esfriando, o que ajuda. Já o desemprego caiu para 4,0% (antes 4,1%), sinal de emprego forte, que pesa. O salário médio subiu +0,21% no mês (+2,97% em 12 meses), ritmo neutro. Os juros do Treasury caíram em 09/12/2026: o de 2 anos para 4,78% (antes 4,83%) e o de 10 anos para 4,92% (antes 5,01%), o que favorece a tecnologia. Mas o Nasdaq 100 fechou em 25.980,12 pontos em 10/12/2026, com -3,25% no dia, mostrando o humor negativo."
+    "O tema principal do dia é o Fed endurecendo o discurso. Lisa Cook diz que o Fed ainda precisa elevar os juros mais duas ou três vezes [1], e Goolsbee, presidente do Fed de Chicago, se diz preocupado com uma inflação que está piorando [2]. Outras autoridades do banco central também mostram preocupação com a inflação [3][4]. Isso importa para o Nasdaq porque juros mais altos tornam o dinheiro mais caro e reduzem o valor que o mercado dá aos lucros futuros das empresas de tecnologia, que são a maior parte do índice.",
+    "O segundo tema é o medo em torno da inteligência artificial: houve nova onda de vendas de ações de tecnologia [6], investidores trocaram tecnologia por títulos [7] e Wall Street viveu um dia de venda generalizada [8], com o S&P 500 caindo na semana [9]. O efeito se espalhou para a Ásia [11] e para os chips europeus [12], e há sinais de medo, como a compra de proteção contra um tombo forte da bolsa [16]. Os alívios vieram na sexta: Nasdaq e S&P 500 fecharam em alta com pausa nas vendas de tecnologia e queda do petróleo [17], e o juro do título de 10 anos vem caindo em dezembro [18].",
+    "Nos dados oficiais, o payroll de nov/2026 (preliminar, divulgado em 04/12/2026) mostrou -6 mil vagas, bem abaixo da média dos 3 meses anteriores (+111 mil). A taxa de desemprego caiu para 4,0% (antes 4,1%) e o salário médio por hora subiu +0,21% no mês (+2,97% em 12 meses). A inflação ao consumidor (CPI) está em 3,73% em 12 meses, o que coloca a economia na fase \"inflação\": nela, emprego fraco ajuda o Nasdaq (menos pressão por juros) e emprego forte atrapalha. Por isso o payroll fraco vota a favor, enquanto o desemprego em queda e a própria inflação alta votam contra; o salário, em ritmo moderado, fica neutro. Os juros do Treasury estão em 4,78% (2 anos, parado) e 4,93% (10 anos, ante 4,92% no dia anterior), praticamente sem efeito. O Nasdaq 100 fechou em 26.312,85 pontos em 11/12/2026, com +1,28% no dia."
   ],
   "espera": [
-    "As pistas oficiais para o próximo payroll apontam para emprego ainda firme. O ADP de nov/2026 mostrou +76 mil vagas privadas, perto da média de +63 mil dos 3 meses anteriores, sem mudar o quadro. Os pedidos de seguro-desemprego ficaram em 193 mil na semana até 05/12/2026, perto da média de 4 semanas de 191,8 mil, dentro do normal. Os pedidos contínuos caíram para 1,661 milhão (semana até 28/11/2026, ante 1,693 milhão 4 semanas antes) e as vagas abertas (JOLTS) subiram para 7,74 milhões em out/2026 (antes 7,53 milhões), dois sinais de emprego forte. A data do próximo payroll ainda não aparece nos dados oficiais coletados; ele costuma sair às 8h30 de Nova York.",
-    "Com a inflação alta e um Fed que acaba de subir os juros, um payroll forte tenderia a reforçar a ideia de juros altos por mais tempo e pesar ainda mais no Nasdaq; um payroll fraco, como o último, tenderia a aliviar a pressão por juros e ajudar. Até lá, o mercado vai acompanhar os novos pedidos semanais de seguro-desemprego, as notícias sobre o financiamento da IA e os sinais do Fed. Este resumo é refeito todos os dias."
+    "As pistas oficiais para o próximo payroll estão mistas. O emprego privado da ADP veio em +76 mil em nov/2026, perto da média dos 3 meses anteriores (+63 mil). Os pedidos de seguro-desemprego ficaram em 193 mil na semana até 05/12/2026 (média de 4 semanas de 191,8 mil), dentro do normal. Já os pedidos contínuos caíram para 1,661 milhão (ante 1,693 milhão quatro semanas antes) e as vagas abertas do JOLTS subiram para 7,74 milhões em out/2026 (antes 7,53 milhões), sinais de mercado de trabalho ainda firme. A data do próximo payroll ainda não aparece nos dados oficiais coletados hoje.",
+    "Com a inflação alta e o Fed falando em subir juros, um payroll forte tenderia a reforçar a ideia de mais altas e pesaria no Nasdaq; um payroll fraco, como o último, aliviaria a pressão por juros e ajudaria as ações de tecnologia. Até lá, o mercado segue atento aos novos discursos do Fed, aos dados semanais de seguro-desemprego e ao humor em torno da IA. Este resumo é refeito todos os dias."
   ],
   "manchetes": [
     {
       "regiao": "brasil",
-      "fonte": "Investing.com Brasil",
-      "titulo": "Wall Street tomba cerca de 3% com temores sobre IA e perspectiva de mais altas de juros",
-      "link": "https://br.investing.com/news/economy-news/wall-st-registra-forte-queda-com-temores-sobre-iae-mercado-ve-mais-altas-de-juros-2151364",
+      "fonte": "InfoMoney",
+      "titulo": "Fed ainda precisa elevar juros mais duas ou três vezes, diz Lisa Cook",
+      "link": "https://www.infomoney.com.br/economia/fed-ainda-precisa-elevar-juros-mais-duas-ou-tres-vezes-diz-lisa-cook/",
       "idioma": "pt",
-      "publicado_em": "2026-12-10T22:21:19+00:00",
+      "publicado_em": "2026-12-11T22:41:20+00:00",
       "sinal": -1,
-      "porque": "Queda forte das bolsas de Nova York por medo da IA e de mais juros: ruim para o Nasdaq."
+      "porque": "Lisa Cook, do Fed, defende mais altas de juros, sinal de Fed mais duro, o que pesa nas ações de tecnologia."
     },
     {
-      "regiao": "eua",
-      "fonte": "Investing.com",
-      "titulo": "Global bonds surge as AI financing rout sends investors fleeing tech",
-      "link": "https://www.investing.com/news/forex-news/global-bonds-surge-as-ai-financing-rout-sends-investors-fleeing-tech-5081097",
+      "regiao": "europa",
+      "fonte": "CNBC Europe",
+      "titulo": "Chicago Fed President Goolsbee worries that inflation is 'getting worse'",
+      "link": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
       "idioma": "en",
-      "publicado_em": "2026-12-11T06:09:07+00:00",
+      "publicado_em": "2026-12-11T16:23:44+00:00",
       "sinal": -1,
-      "porque": "Investidores fugindo das ações de tecnologia para os títulos: pesa no Nasdaq."
-    },
-    {
-      "regiao": "brasil",
-      "fonte": "Money Times",
-      "titulo": "Wall Street fecha sessão em queda de 3% com perspectivas de um Fed mais agressivo em 2027",
-      "link": "https://www.moneytimes.com.br/wall-street-fecha-sessao-em-queda-de-cerca-de-3-com-perspectivas-de-um-fed-mais-agressivo-em-2027-davs/",
-      "idioma": "pt",
-      "publicado_em": "2026-12-10T22:10:45+00:00",
-      "sinal": -1,
-      "porque": "Wall Street em queda com a visão de um Fed mais agressivo: juros altos pesam na tecnologia."
-    },
-    {
-      "regiao": "brasil",
-      "fonte": "Investing.com Brasil",
-      "titulo": "Wall Street abre em baixa após dados de inflação reforçarem apostas em aumento de juros",
-      "link": "https://br.investing.com/news/economy-news/wall-street-abre-em-baixa-apos-dados-de-inflacao-reforcarem-apostas-em--aumento-de-juros-2150981",
-      "idioma": "pt",
-      "publicado_em": "2026-12-10T14:49:21+00:00",
-      "sinal": -1,
-      "porque": "Inflação reforçando apostas em alta de juros: ruim para o Nasdaq."
+      "porque": "O presidente do Fed de Chicago diz que a inflação está piorando, o que aumenta a chance de juros mais altos."
     },
     {
       "regiao": "eua",
       "fonte": "MarketWatch",
-      "titulo": "A ‘buyers strike’ has gripped Wall Street. Only 29 S&P 500 stocks rose in Thursday’s selloff.",
-      "link": "https://www.marketwatch.com/story/a-buyers-strike-has-gripped-wall-street-only-29-s-p-500-stocks-rose-in-thursdays-selloff-938b7a5f?mod=mw_rss_topstories",
+      "titulo": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
+      "link": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
       "idioma": "en",
-      "publicado_em": "2026-12-11T12:52:00+00:00",
+      "publicado_em": "2026-12-11T18:01:00+00:00",
       "sinal": -1,
-      "porque": "Quase nenhuma ação subiu na queda de quinta: sinal de mercado sem compradores."
+      "porque": "O Fed passou a falar em subir juros para conter a inflação, um ambiente ruim para o Nasdaq."
+    },
+    {
+      "regiao": "brasil",
+      "fonte": "Investing.com Brasil",
+      "titulo": "Autoridades do Fed expressam preocupações sobre trajetória da inflação",
+      "link": "https://br.investing.com/news/economy-news/autoridades-do-fed-expressam-preocupacoes-sobre-trajetoria-da-inflacao-2152304",
+      "idioma": "pt",
+      "publicado_em": "2026-12-11T18:35:47+00:00",
+      "sinal": -1,
+      "porque": "Dirigentes do Fed preocupados com a inflação indicam juros altos por mais tempo."
+    },
+    {
+      "regiao": "brasil",
+      "fonte": "Investing.com Brasil",
+      "titulo": "Pausa prolongada do Fed pode pressionar ações e custos de crédito",
+      "link": "https://br.investing.com/news/stock-market-news/pausa-prolongada-do-fed-pode-pressionar-acoes-e-custos-de-credito-2152189",
+      "idioma": "pt",
+      "publicado_em": "2026-12-11T15:10:45+00:00",
+      "sinal": -1,
+      "porque": "Juros parados em nível alto por muito tempo encarecem o crédito e pressionam as ações."
     },
     {
       "regiao": "europa",
@@ -70,97 +70,47 @@
       "idioma": "en",
       "publicado_em": "2026-12-11T07:18:53+00:00",
       "sinal": -1,
-      "porque": "Nova onda de vendas em tecnologia por ansiedade com a IA: desfavorável ao Nasdaq."
+      "porque": "Nova onda de venda de ações de tecnologia por medo sobre o futuro da IA atinge em cheio o Nasdaq."
     },
     {
-      "regiao": "brasil",
-      "fonte": "Investing.com Brasil",
-      "titulo": "Futuros de ações dos EUA caem com preocupações sobre IA e juros",
-      "link": "https://br.investing.com/news/stock-market-news/futuros-de-acoes-dos-eua-caem-com-preocupacoes-sobre-ia-e-juros-2151545",
-      "idioma": "pt",
-      "publicado_em": "2026-12-11T01:06:50+00:00",
+      "regiao": "eua",
+      "fonte": "Investing.com",
+      "titulo": "Global bonds surge as AI financing rout sends investors fleeing tech",
+      "link": "https://www.investing.com/news/forex-news/global-bonds-surge-as-ai-financing-rout-sends-investors-fleeing-tech-5081097",
+      "idioma": "en",
+      "publicado_em": "2026-12-11T06:09:07+00:00",
       "sinal": -1,
-      "porque": "Futuros de Nova York em queda por IA e juros: o dia começa pressionado."
+      "porque": "Investidores fugindo da tecnologia por causa do financiamento da IA é um sinal ruim para o Nasdaq."
     },
     {
       "regiao": "eua",
       "fonte": "MarketWatch",
-      "titulo": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
-      "link": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
+      "titulo": "A ‘buyers strike’ has gripped Wall Street. Only 29 S&P 500 stocks rose in Thursday’s selloff.",
+      "link": "https://www.marketwatch.com/story/a-buyers-strike-has-gripped-wall-street-only-29-s-p-500-stocks-rose-in-thursdays-selloff-938b7a5f?mod=mw_rss_topstories",
       "idioma": "en",
-      "publicado_em": "2026-12-10T21:39:00+00:00",
+      "publicado_em": "2026-12-11T12:52:00+00:00",
       "sinal": -1,
-      "porque": "Sinais de rachaduras na dívida ligada à IA e no crédito de risco após a alta de juros: preocupa."
+      "porque": "Venda generalizada em Wall Street, com pouquíssimas ações em alta, mostra humor negativo."
     },
     {
       "regiao": "eua",
       "fonte": "MarketWatch",
-      "titulo": "Fed rate hikes are flattening the yield curve again. Could a recession warning be next?",
-      "link": "https://www.marketwatch.com/story/fed-rate-hikes-are-flattening-the-yield-curve-again-could-a-recession-warning-be-next-e8532034?mod=mw_rss_topstories",
+      "titulo": "19 stocks that were up at least 5% as the S&P 500 sank this week",
+      "link": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
       "idioma": "en",
-      "publicado_em": "2026-12-10T19:03:00+00:00",
+      "publicado_em": "2026-12-11T22:33:00+00:00",
       "sinal": -1,
-      "porque": "Altas de juros achatando a curva e levantando o risco de recessão: ruim para ações."
-    },
-    {
-      "regiao": "eua",
-      "fonte": "MarketWatch",
-      "titulo": "Has Nvidia reached ‘peak negativity’? Wall Street is divided as 10-Q lays bare the mounting risks.",
-      "link": "https://www.marketwatch.com/story/has-nvidia-reached-peak-negativity-wall-street-is-divided-as-10-q-lays-bare-the-mounting-risks-98d73d62?mod=mw_rss_topstories",
-      "idioma": "en",
-      "publicado_em": "2026-12-10T16:39:00+00:00",
-      "sinal": -1,
-      "porque": "Riscos crescentes na Nvidia, uma das maiores do Nasdaq: dúvida pesa no índice."
+      "porque": "O S&P 500 caiu na semana, sinal de semana ruim para as bolsas de Nova York."
     },
     {
       "regiao": "brasil",
-      "fonte": "Investing.com Brasil",
-      "titulo": "Nscale suspende trabalhos em data center da Anthropic por dificuldades financeiras",
-      "link": "https://br.investing.com/news/stock-market-news/nscalesuspende-trabalhos-em-data-center-da-anthropic-por-dificuldades-financeiras-2151312",
+      "fonte": "Money Times",
+      "titulo": "Wall Street opera sem direção única após derrocada da véspera com temor sobre IA",
+      "link": "https://www.moneytimes.com.br/wall-street-10-12-26-lils/",
       "idioma": "pt",
-      "publicado_em": "2026-12-10T20:42:03+00:00",
+      "publicado_em": "2026-12-11T14:45:39+00:00",
       "sinal": -1,
-      "porque": "Projeto de data center de IA suspenso por falta de dinheiro: reforça o medo sobre o financiamento da IA."
-    },
-    {
-      "regiao": "europa",
-      "fonte": "CNBC Europe",
-      "titulo": "Default risk: Private credit's $107 billion refinancing test looms as interest rates climb",
-      "link": "https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html",
-      "idioma": "en",
-      "publicado_em": "2026-12-11T12:03:29+00:00",
-      "sinal": -1,
-      "porque": "Crédito privado sob pressão com juros subindo: risco para o mercado americano."
-    },
-    {
-      "regiao": "brasil",
-      "fonte": "InfoMoney",
-      "titulo": "Dólar sobe globalmente e DXY renova máxima em 21 meses com visão de juros mais altos",
-      "link": "https://www.infomoney.com.br/mercados/dolar-sobe-globalmente-e-dxy-renova-maxima-em-21-meses-com-visao-de-juros-mais-altos/",
-      "idioma": "pt",
-      "publicado_em": "2026-12-10T21:48:13+00:00",
-      "sinal": -1,
-      "porque": "Dólar forte no mundo com visão de juros mais altos nos EUA: aperta as condições para as bolsas."
-    },
-    {
-      "regiao": "brasil",
-      "fonte": "Investing.com Brasil",
-      "titulo": "Moedas asiáticas caem com dólar rumo à sétima alta semanal consecutiva",
-      "link": "https://br.investing.com/news/forex-news/moedas-asiaticas-caem-com-dolar-rumo-a-setima-alta-semanal-consecutiva-2151597",
-      "idioma": "pt",
-      "publicado_em": "2026-12-11T03:51:25+00:00",
-      "sinal": -1,
-      "porque": "Dólar a caminho de mais uma alta semanal: sinal de juros altos nos EUA."
-    },
-    {
-      "regiao": "brasil",
-      "fonte": "Investing.com Brasil",
-      "titulo": "Ouro recua com inflação persistente nos EUA e apostas no Fed aumentam",
-      "link": "https://br.investing.com/news/stock-market-news/ouro-recua-com-inflacao-persistente-nos-eua-e-apostas-no-fed-aumentam-2151542",
-      "idioma": "pt",
-      "publicado_em": "2026-12-11T00:56:28+00:00",
-      "sinal": -1,
-      "porque": "Inflação persistente nos EUA aumentando apostas no Fed: mais juros, ruim para o Nasdaq."
+      "porque": "O tombo da véspera em Wall Street veio do temor sobre a IA, tema central para as big techs."
     },
     {
       "regiao": "brasil",
@@ -170,7 +120,7 @@
       "idioma": "pt",
       "publicado_em": "2026-12-11T09:15:00+00:00",
       "sinal": -1,
-      "porque": "Bolsas da Ásia caindo por tecnologia e juros nos EUA: o clima ruim se espalha."
+      "porque": "Bolsas da Ásia caíram pressionadas por tecnologia e pelos juros nos EUA, o mesmo peso que atinge o Nasdaq."
     },
     {
       "regiao": "brasil",
@@ -180,104 +130,147 @@
       "idioma": "pt",
       "publicado_em": "2026-12-11T08:34:41+00:00",
       "sinal": -1,
-      "porque": "Chips europeus em queda por temores do Fed e da IA: mesmo tema que pesa no Nasdaq."
+      "porque": "Ações de chips na Europa caíram com medo do Fed e da IA, setor que pesa muito no Nasdaq."
     },
     {
       "regiao": "brasil",
-      "fonte": "InfoMoney",
-      "titulo": "Ações europeias caem após sinalização hawkish do Fed",
-      "link": "https://www.infomoney.com.br/mercados/acoes-europeias-caem-apos-sinalizacao-hawkish-do-fed/",
+      "fonte": "Investing.com Brasil",
+      "titulo": "+50%, +48%, +46%: as escolhas de saúde da IA resistem enquanto as ações caem após o CPI",
+      "link": "https://br.investing.com/news/stock-market-news/50-48-46-as-escolhas-de-saude-da-ia-resistem-enquanto-as-acoes-caem-apos-o-cpi-2151609",
       "idioma": "pt",
-      "publicado_em": "2026-12-10T18:40:09+00:00",
+      "publicado_em": "2026-12-11T04:28:59+00:00",
       "sinal": -1,
-      "porque": "Europa em queda após sinal duro do Fed: confirma o peso do Fed nas bolsas."
+      "porque": "As ações caíram depois do dado de inflação americana, sinal de que o CPI assustou o mercado."
     },
     {
       "regiao": "eua",
-      "fonte": "MarketWatch",
-      "titulo": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
-      "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+      "fonte": "Investing.com",
+      "titulo": "Canadian dollar remains near 20-month low as Fed rate outlook props up greenback",
+      "link": "https://www.investing.com/news/forex-news/canadian-dollar-remains-near-20month-low-as-fed-rate-outlook-props-up-greenback-5082025",
       "idioma": "en",
-      "publicado_em": "2026-12-10T19:21:00+00:00",
+      "publicado_em": "2026-12-11T13:20:10+00:00",
       "sinal": -1,
-      "porque": "Custo da guerra com o Irã somado às altas de juros do Fed: pressão sobre o consumidor americano."
-    },
-    {
-      "regiao": "brasil",
-      "fonte": "Folha Mercado",
-      "titulo": "Inflação nos EUA segue alta apesar de queda dos preços ao consumidor em novembro",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/inflacao-nos-eua-segue-alta-apesar-de-queda-dos-precos-ao-consumidor-em-novembro.shtml",
-      "idioma": "pt",
-      "publicado_em": "2026-12-10T15:06:00+00:00",
-      "sinal": 0,
-      "porque": "Inflação americana ainda alta, mas com queda de preços no mês: sinal misto."
+      "porque": "A expectativa de juros do Fed sustenta o dólar forte, o que costuma pesar nas ações americanas."
     },
     {
       "regiao": "europa",
       "fonte": "CNBC Europe",
-      "titulo": "Here's the inflation breakdown for November 2026 — in one chart",
-      "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
+      "titulo": "Default risk: Private credit's $107 billion refinancing test looms as interest rates climb",
+      "link": "https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html",
       "idioma": "en",
-      "publicado_em": "2026-12-10T16:46:10+00:00",
-      "sinal": 0,
-      "porque": "Detalhamento da inflação de novembro nos EUA: informativo, sem direção clara."
-    },
-    {
-      "regiao": "eua",
-      "fonte": "MarketWatch",
-      "titulo": "Why the bull market is likely to survive the Fed’s latest interest-rate hike",
-      "link": "https://www.marketwatch.com/story/why-the-bull-market-is-likely-to-survive-the-feds-latest-interest-rate-hike-38b44967?mod=mw_rss_topstories",
-      "idioma": "en",
-      "publicado_em": "2026-12-10T17:46:00+00:00",
-      "sinal": 1,
-      "porque": "Visão de que a alta das ações deve sobreviver à alta de juros do Fed: alívio."
-    },
-    {
-      "regiao": "brasil",
-      "fonte": "InfoMoney",
-      "titulo": "Anthropic aguarda veredicto de Wall Street à medida que dúvidas pós-IPO diminuem",
-      "link": "https://www.infomoney.com.br/mercados/anthropic-aguarda-veredicto-de-wall-street-a-medida-que-duvidas-pos-ipo-diminuem/",
-      "idioma": "pt",
-      "publicado_em": "2026-12-11T12:35:54+00:00",
-      "sinal": 1,
-      "porque": "Dúvidas sobre o IPO da Anthropic diminuindo: notícia positiva para a tecnologia."
-    },
-    {
-      "regiao": "brasil",
-      "fonte": "InfoMoney",
-      "titulo": "Trump: Fed acabou de fazer o mercado de ações cair 1.500 pontos, ou US$ 2,3 trilhões",
-      "link": "https://www.infomoney.com.br/mercados/trump-fed-acabou-de-fazer-o-mercado-de-acoes-cair-1-500-pontos-ou-us-23-trilhoes/",
-      "idioma": "pt",
-      "publicado_em": "2026-12-10T20:01:04+00:00",
-      "sinal": 0,
-      "porque": "Trump culpando o Fed pela queda das bolsas: pressão política, sem efeito direto nos juros."
-    },
-    {
-      "regiao": "brasil",
-      "fonte": "Money Times",
-      "titulo": "Donald Trump volta a criticar alta de juros do Fed e diz que trabalha para evitar shutdown",
-      "link": "https://www.moneytimes.com.br/donald-trump-volta-a-criticar-alta-de-juros-do-fed-e-diz-que-trabalha-para-evitar-shutdown-mlem/",
-      "idioma": "pt",
-      "publicado_em": "2026-12-10T16:11:02+00:00",
-      "sinal": 0,
-      "porque": "Trump critica a alta de juros e diz trabalhar para evitar shutdown: efeito incerto."
+      "publicado_em": "2026-12-11T12:03:29+00:00",
+      "sinal": -1,
+      "porque": "Juros subindo apertam empresas endividadas e aumentam o risco de calote, o que deixa o mercado mais cauteloso."
     },
     {
       "regiao": "europa",
       "fonte": "CNBC Europe",
-      "titulo": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
-      "link": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
+      "titulo": "On an otherwise quiet Friday for stocks, someone is buying 'Armageddon' calls on VIX",
+      "link": "https://www.cnbc.com/2026/12/11/on-an-otherwise-quiet-friday-for-stocks-someone-is-buying-armageddon-calls-on-vix.html",
       "idioma": "en",
-      "publicado_em": "2026-12-10T14:29:03+00:00",
+      "publicado_em": "2026-12-11T20:15:33+00:00",
+      "sinal": -1,
+      "porque": "Alguém está comprando proteção contra um tombo forte da bolsa, sinal de medo no mercado."
+    },
+    {
+      "regiao": "brasil",
+      "fonte": "Investing.com Brasil",
+      "titulo": "Nasdaq e S&P 500 fecham em alta com pausa nas vendas no setor de tecnologia e queda nos preços do petróleo",
+      "link": "https://br.investing.com/news/economy-news/nasdaq-e-sp-500-fecham-em-alta-com-pausa-nas-vendas-no-setor-de-tecnologia-e-queda-nos-precos-do-petroleo-2152414",
+      "idioma": "pt",
+      "publicado_em": "2026-12-11T22:07:26+00:00",
+      "sinal": 1,
+      "porque": "Nasdaq e S&P 500 fecharam em alta com pausa nas vendas de tecnologia e petróleo mais barato: alívio."
+    },
+    {
+      "regiao": "eua",
+      "fonte": "MarketWatch",
+      "titulo": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
+      "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
+      "idioma": "en",
+      "publicado_em": "2026-12-11T21:41:00+00:00",
+      "sinal": 1,
+      "porque": "O juro do título de 10 anos caindo em dezembro alivia a pressão sobre as ações de tecnologia."
+    },
+    {
+      "regiao": "brasil",
+      "fonte": "Investing.com Brasil",
+      "titulo": "Anthropic entra no Nasdaq 100 enquanto CoreWeave é removida na revisão anual",
+      "link": "https://br.investing.com/news/stock-market-news/anthropic-entra-no-nasdaq-100-enquanto-coreweave-e-removida-na-revisao-anual-2152586",
+      "idioma": "pt",
+      "publicado_em": "2026-12-12T07:06:07+00:00",
       "sinal": 0,
-      "porque": "Trump fala sobre o presidente do Fed, Warsh, e a diretoria: ruído político, efeito incerto."
+      "porque": "A troca de empresas no Nasdaq 100 é uma mudança de composição do índice, sem efeito claro de alta ou queda."
+    },
+    {
+      "regiao": "brasil",
+      "fonte": "Investing.com Brasil",
+      "titulo": "Sistema financeiro permanece resiliente apesar da volatilidade, diz dirigente do Fed",
+      "link": "https://br.investing.com/news/economy-news/sistema-financeiro-permanece-resiliente-apesar-da-volatilidade-diz-dirigente-do-fed-2152324",
+      "idioma": "pt",
+      "publicado_em": "2026-12-11T19:26:05+00:00",
+      "sinal": 0,
+      "porque": "Fed dizendo que o sistema financeiro está resistente tranquiliza, mas não muda os juros."
+    },
+    {
+      "regiao": "eua",
+      "fonte": "Investing.com",
+      "titulo": "Where is the U.S. dollar headed after the latest Fed and inflation signals?",
+      "link": "https://www.investing.com/news/forex-news/where-is-the-us-dollar-headed-after-the-latest-fed-and-inflation-signals-93CH-5082031",
+      "idioma": "en",
+      "publicado_em": "2026-12-11T13:26:05+00:00",
+      "sinal": 0,
+      "porque": "Análise sobre o rumo do dólar depois dos sinais do Fed e da inflação, sem direção definida no título."
+    },
+    {
+      "regiao": "brasil",
+      "fonte": "Investing.com Brasil",
+      "titulo": "Governador de Maryland declara estado de emergência em meio a ataques cibernéticos a sistema de seguro-desemprego",
+      "link": "https://br.investing.com/news/stock-market-news/governador-de-maryland-declara-estado-de-emergencia-em-meio-a-ataques-ciberneticos-a-sistema-de-segurodesemprego-2152484",
+      "idioma": "pt",
+      "publicado_em": "2026-12-12T00:07:37+00:00",
+      "sinal": 0,
+      "porque": "Ataques ao sistema de seguro-desemprego de um estado americano podem atrapalhar dados de emprego, mas sem efeito claro."
     }
   ],
   "descartadas": [
+    "https://www.infomoney.com.br/onde-investir/genoa-ve-bolsa-e-dolar-sob-pressao-em-2027-e-mantem-aposta-em-juros/",
+    "https://br.investing.com/news/insider-trading-news/diretor-da-grove-collaborative-compra-us-54072-em-acoes-93CH-2152598",
+    "https://br.investing.com/news/sec-filings/blink-energy-realiza-grupamento-reverso-de-acoes-na-proporcao-1-para-30-na-nasdaq-93CH-2152467",
+    "https://br.investing.com/news/sec-filings/celularity-recebe-aviso-da-nasdaq-por-nao-conformidade-com-padroes-de-listagem-93CH-2152446",
+    "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-575-nesta-sexta-feira-mas-sobe-074-na-semana",
+    "https://br.investing.com/news/economy-news/diretora-diz-que-fed-ainda-nao-fez-o-suficiente-com-taxas-e-quemais-dois-ou-tres-aumentos-sao-possiveis-2152436",
+    "https://br.investing.com/news/stock-market-news/keo-energy-mira-ipo-na-nasdaq-para-financiar-retomada-do-petroleo-na-venezuela-93CH-2152432",
+    "https://br.investing.com/news/sec-filings/olenox-industries-recebe-aviso-de-cancelamento-de-listagem-na-nasdaq-apos-queda-das-acoes-93CH-2152428",
+    "https://br.investing.com/news/company-news/elauwit-connection-recebe-aviso-do-nasdaq-e-anuncia-aposentadoria-do-ceo-93CH-2152413",
+    "https://br.investing.com/news/company-news/jstar-ymat-recebe-notificacao-do-nasdaq-por-nao-conformidade-com-float-publico-93CH-2152411",
+    "https://www.moneytimes.com.br/bolsas-de-nova-york-fecham-sem-direcao-unica-com-queda-do-petroleo-e-alivio-no-setor-de-tecnologia-dav/",
+    "https://www.infomoney.com.br/mercados/nasdaq-e-sp-500-sobem-com-pausa-nas-vendas-de-techs-e-queda-do-petroleo/",
+    "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories",
+    "https://br.investing.com/news/forex-news/dolar-a-vista-fecha-em-baixa-de-054-a-r57503-na-venda-2152341",
+    "https://www.moneytimes.com.br/dolar-fecha-em-queda-de-054-e-recua-para-r-57506-com-alivio-externo-davs/",
+    "https://www.infomoney.com.br/mercados/brasil-sob-pressao-pacote-fiscal-frustra-juros-seguem-altos-e-bolsa-perde-forca/",
+    "https://br.investing.com/news/sec-filings/axiom-solutions-international-sera-separada-da-flex-com-negociacoes-na-nasdaq-em-janeiro-93CH-2152312",
+    "https://br.investing.com/news/company-news/lloyds-de-londres-corta-pequeno-numero-de-empregos-apos-reestruturacao-93CH-2152294",
+    "https://br.investing.com/news/economic-indicators/fed-pode-precisar-ser-mais-agressivo-se-inflacao-piorar-diz-goolsbee-2152291",
+    "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/portaria-do-ministerio-do-trabalho-permite-que-mais-profissionais-possam-negociar-folga-apos-fim-da-6x1.shtml",
+    "https://www.moneytimes.com.br/europa-11-12-26-lils/",
+    "https://www.infomoney.com.br/mercados/dolar-sobe-por-pressao-externa-e-risco-fiscal-alta-pode-favorecer-ajuste-no-brasil/",
+    "https://www.infomoney.com.br/economia/clima-pressiona-inflacao-de-alimentos-que-tem-maior-alta-desde-2022-mostra-ibge/",
+    "https://br.investing.com/news/economy-news/wall-street-opera-sem-direcao-comum-em-meio-a-fraqueza-do-petroleo-e-apostas-em-alta-de-juros-2152208",
+    "https://br.investing.com/news/economy-news/goolsbee-do-fed-de-chicago-apoia-alta-de-juros-e-alerta-para-superaquecimento-da-inflacao-2152200",
+    "https://www.infomoney.com.br/onde-investir/os-titulos-isentos-recomendados-antes-do-fim-da-isencao-de-cris-e-cras/",
+    "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/laboratorio-chines-restringe-modelo-de-ia-por-riscos-a-seguranca-cibernetica.shtml",
+    "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inpc-inflacao-que-corrige-salarios-acumula-489-em-12-meses",
+    "https://www.moneytimes.com.br/da-black-friday-ao-el-nino-por-que-a-inflacao-deve-ganhar-ainda-mais-forca-em-dezembro-jcav/",
+    "https://www.infomoney.com.br/economia/ipca-novembro-sobe-036-alimentos-servicos-travam-corte-selic/",
+    "https://br.investing.com/news/forex-news/dolar-canadense-perto-da-minima-de-20-meses-com-expectativas-do-fed-2151995",
+    "https://www.investing.com/news/forex-news/citi-advocates-buying-usdcad-after-dovish-boc-elevated-us-cpi-5082024",
     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inflacao-oficial-fica-em-036-em-novembro-puxada-por-alimentos",
     "https://br.investing.com/news/company-news/goodvision-ai-estreia-na-nasdaq-apos-conclusao-de-acordo-spac-de-us-37-milhoes-93CH-2151968",
     "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-em-queda-com-desvalorizacao-da-moeda-no-exterior.shtml",
     "https://br.investing.com/news/economic-indicators/inflacao-ipca-do-brasil-sobe-036-em-novembro-acima-do-previsto-93CH-2151941",
+    "https://www.infomoney.com.br/mercados/anthropic-aguarda-veredicto-de-wall-street-a-medida-que-duvidas-pos-ipo-diminuem/",
     "https://br.investing.com/news/forex-news/dolar-inicia-sessao-em-queda-ante-o-real-em-sintonia-com-o-exterior-2151921",
     "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-11122026/",
     "https://www.moneytimes.com.br/ipca-acelera-em-novembro-11-12-2026-jcav/",
@@ -298,35 +291,6 @@
     "https://br.investing.com/news/economic-indicators/inflacao-da-suecia-chega-a-19-em-novembro-perto-da-meta-do-banco-central-93CH-2151675",
     "https://br.investing.com/news/forex-news/titulos-globais-disparam-enquanto-crise-de-financiamento-em-ia-afasta-investidores-do-setor-de-tecnologia-2151638",
     "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
-    "https://br.investing.com/news/stock-market-news/australia--acoes-fecharam-o-pregao-em-queda-e-o-indice-spasx-200-recuou-244-2151618",
-    "https://br.investing.com/news/stock-market-news/50-48-46-as-escolhas-de-saude-da-ia-resistem-enquanto-as-acoes-caem-apos-o-cpi-2151609",
-    "https://br.investing.com/news/insider-trading-news/executivo-da-abbott-laboratories-vende-us-41-milhoes-em-acoes-93CH-2151601",
-    "https://br.investing.com/news/insider-trading-news/executivo-da-adp-brian-michaud-vende-us-386052-em-acoes-da-empresa-93CH-2151532",
-    "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-171-e-fecha-proximo-de-r-580-em-dia-de-aversao-ao-risco",
-    "https://br.investing.com/news/stock-market-news/kroger-e-investigada-por-uso-irregular-de-vistos-de-trabalho-estrangeiro-2151480",
-    "https://br.investing.com/news/sec-filings/tigo-energy-recebe-notificacao-da-nasdaq-por-descumprimento-do-preco-minimo-de-oferta-93CH-2151446",
-    "https://www.infomoney.com.br/mercados/taxas-dos-dis-fecham-com-variacoes-modestas-apos-decisoes-sobre-juros/",
-    "https://br.investing.com/news/stock-market-news/ibovespa-fecha-em-queda-com-receios-fiscais-e-perspectivas-de-juros-elevados-2151362",
-    "https://br.investing.com/news/sec-filings/papeis-da-bayview-acquisition-corp-sao-retirados-da-nasdaq-apos-voto-de-acionistas-93CH-2151415",
-    "https://www.moneytimes.com.br/ibovespa-10-12-26-lils/",
-    "https://www.infomoney.com.br/mercados/dow-jones-sp-500-e-nasdaq-caem-3-com-temores-com-ia-e-visao-sobre-juros-altos/",
-    "https://www.moneytimes.com.br/ouro-fecha-em-queda-de-147-com-expectativa-de-juros-mais-altos-pelo-fed-davs/",
-    "https://www.moneytimes.com.br/dolar-10-12-26-lils/",
-    "https://www.bbc.co.uk/news/articles/cw143yg8x843o?at_medium=RSS&at_campaign=rss",
-    "https://br.investing.com/news/stock-market-news/por-que-o-etf-vanguard-sp-500-esta-caindo-hoje-93CH-2151260",
-    "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
-    "https://br.investing.com/news/stock-market-news/por-que-o-spdr-sp-500-etf-trust-esta-caindo-hoje-93CH-2151251",
-    "https://www.moneytimes.com.br/no-vermelho-ibovespa-perde-3-mil-pontos-com-pec-desidratada-e-tombo-de-wall-street/",
-    "https://br.investing.com/news/stock-market-news/reforma-de-capital-do-fed-bancos-menores-podem-ter-mais-alivio-que-gigantes-de-wall-street-2151227",
-    "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
-    "https://www.infomoney.com.br/minhas-financas/com-medo-do-futuro-jovens-querem-casa-carro-e-emprego-formal-aponta-estudo-da-visa/",
-    "https://br.investing.com/news/economy-news/warshnao-quer-enfrentar-diretoria-diz-trump-2151198",
-    "https://www.cnbc.com/2026/12/10/sullivan-power-insider-four-power-ai-stocks.html",
-    "https://www.theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year",
-    "https://www.moneytimes.com.br/europa-10-12-26-lils/",
-    "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/como-a-classe-media-ganha-dinheiro-com-os-juros-altos-no-brasil-e-tambem-sofre-com-eles.shtml",
-    "https://www.infomoney.com.br/onde-investir/fim-dos-isentos-como-ficam-lci-lca-e-outros-titulos-com-novo-ir-de-5/",
-    "https://www.moneytimes.com.br/wall-street-abertura-10-12-26-lils/",
-    "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/2027-e-um-ano-perdido-para-o-brasil-com-baixo-crescimento-e-alta-inflacao-diz-bofa.shtml"
+    "https://br.investing.com/news/stock-market-news/australia--acoes-fecharam-o-pregao-em-queda-e-o-indice-spasx-200-recuou-244-2151618"
   ]
 }
