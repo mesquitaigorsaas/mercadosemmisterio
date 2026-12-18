@@ -1,37 +1,17 @@
 {
-  "data": "2026-12-17",
-  "escritoEm": "2026-12-17T23:20:52.605Z",
-  "titulo": "Nasdaq sobe com os chips, mas o Fed ainda fala em mais juros",
+  "data": "2026-12-18",
+  "escritoEm": "2026-12-18T14:30:05.210Z",
+  "titulo": "Nasdaq dispara, mas Micron e juros no Japão pedem cautela",
   "paragrafos": [
-    "O tema principal do dia é a forte alta das bolsas americanas puxada pelas ações de chips. O S&P 500 e o Nasdaq subiram 2% com ganhos de chips, com o depoimento de Lutnick no foco [1], e Wall Street subiu pelo segundo dia seguido com a Nvidia em evidência, com o Nasdaq perto de 3% de alta [2]. As ações de chips entraram em um novo mercado de alta [3], e o Dow Jones fechou na máxima do dia com impulso de Trump [4]. Isso importa para o Nasdaq porque chips e grandes empresas de tecnologia têm o maior peso no índice: quando elas sobem juntas, o índice inteiro sobe.",
-    "O lado ruim vem dos juros. Hammack disse que são necessários \"mais alguns\" aumentos de juros pelo Fed [5], há manchete falando que o Fed prepara novas altas em 2027 [6], e os rendimentos dos Treasuries, os títulos do governo americano, subiram junto com a recuperação das ações e a alta do petróleo [8]. Os pedidos semanais de seguro-desemprego nos EUA caíram ao nível mais baixo em mais de 57 anos [7], sinal de emprego forte que, com inflação alta, reforça a ideia de juros altos. Há também um alerta de que o mercado de dívida ligado à IA está frágil [12]. Como alívio, o dólar caiu com o apetite por risco nos EUA [11], e bancos veem com bons olhos Microsoft [14] e os chips de AMD e Broadcom [15]. No campo misto, Trump se disse decepcionado com Warsh no Fed e defendeu juros mais baixos [9], o BCE subiu juros enquanto o Banco da Inglaterra pausou, com o Fed dividido [10], e a bolsa embute mais risco de recessão do que os economistas veem [13].",
-    "Nos dados oficiais, o payroll de nov/2026 (preliminar, divulgado em 04/12/2026) mostrou -6 mil vagas, bem abaixo da média dos 3 meses anteriores (+111 mil). A taxa de desemprego caiu para 4,0% (antes 4,1%) e o salário médio por hora subiu +0,21% no mês (+2,97% em 12 meses). A inflação ao consumidor (CPI) está em 3,73% em 12 meses, o que coloca a economia na fase \"inflação\": nela, emprego fraco ajuda o Nasdaq (menos pressão por juros) e emprego forte atrapalha. Por isso o payroll fraco vota a favor, o desemprego em queda e a inflação alta votam contra, e o salário fica neutro. Os juros do Treasury subiram em 16/12/2026: 4,71% no título de 2 anos (antes 4,67%) e 4,90% no de 10 anos (antes 4,84%), e votam contra. O Nasdaq 100 fechou em 26.252,68 pontos em 16/12/2026, com +2,04% no dia, o que vota a favor."
+    "O tema principal do dia é o contraste entre a forte alta das bolsas americanas e os novos sinais de cautela. O Nasdaq 100 fechou 17/12/2026 com +4,39% no dia, as ações de chips entraram em um novo mercado de alta [1] e o Dow Jones fechou na máxima do dia [2]. Do outro lado, as projeções da Micron decepcionaram [3] e o Banco Central do Japão elevou os juros ao maior nível em 31 anos, sinalizando novas altas [4]. Isso importa para o Nasdaq porque as empresas de chips e de tecnologia pesam muito no índice: uma projeção fraca no setor pode esfriar a alta, e juros subindo em uma grande economia tendem a encarecer o dinheiro no mundo todo.",
+    "Os juros seguem como o principal ponto contra. Uma das manchetes diz que o Fed prepara novas altas em 2027, enquanto os bancos centrais da Inglaterra e da Europa dão sinais de pausa [5]. Depois de o S&P 500 saltar 4,4% em dois dias, um ex-chefe de análise técnica da Merrill Lynch vê uma queda de 12% à frente [6]; é a opinião de um analista, não um fato. Trump se disse decepcionado com o presidente do Fed e defendeu juros mais baixos [7]. Entre os alívios, o dólar caiu com o apetite por risco nos EUA [8], embora ainda mire a oitava semana de ganhos [9], e as ações de tecnologia se recuperaram [10]. O Morgan Stanley vê a Microsoft como uma das melhores ações de software para o próximo ano [11]. E a Anthropic vai entrar no Nasdaq 100 [13], o que muda a composição do índice, mas não indica sozinho a direção dele.",
+    "Nos dados oficiais, o payroll de nov/2026 (preliminar, divulgado em 04/12/2026) mostrou -6 mil vagas, bem abaixo da média dos 3 meses anteriores (+111 mil). A taxa de desemprego caiu para 4,0% (antes 4,1%) e o salário médio por hora subiu +0,21% no mês (+2,97% em 12 meses). A inflação ao consumidor (CPI) está em 3,73% em 12 meses, acima da meta de 2% do Fed, o que coloca a economia na fase \"inflação\": nela, emprego fraco ajuda o Nasdaq (menos pressão por juros) e emprego forte atrapalha. Por isso o payroll fraco vota a favor, o desemprego em queda e a inflação alta votam contra, e o salário fica neutro. Os juros do Treasury, os títulos do governo americano, subiram em 16/12/2026, último dado disponível: 4,71% no título de 2 anos (antes 4,67%) e 4,90% no de 10 anos (antes 4,84%), e votam contra. O Nasdaq 100 fechou em 27.406,29 pontos em 17/12/2026, o que vota a favor."
   ],
   "espera": [
-    "As pistas oficiais para o próximo payroll apontam para um mercado de trabalho firme. O emprego privado da ADP veio em +76 mil em nov/2026, perto da média dos 3 meses anteriores (+63 mil), sem mudar o quadro. Os pedidos de seguro-desemprego caíram para 181 mil na semana até 12/12/2026 (média de 4 semanas de 187,0 mil), os pedidos contínuos recuaram para 1,683 milhão na semana até 05/12/2026 (4 semanas antes, 1,792 milhão), e as vagas abertas do JOLTS subiram para 7,74 milhões em out/2026 (antes 7,53 milhões). São sinais de emprego forte, o contrário do último payroll. A data do próximo payroll não veio nos dados coletados hoje; o horário habitual de divulgação é 8h30 de Nova York.",
-    "No quadro de hoje, com inflação alta e vozes no Fed defendendo mais altas de juros [5], um payroll forte tenderia a reforçar a ideia de juros altos por mais tempo e a pesar no Nasdaq, mesmo depois da alta dos chips. Um payroll fraco tenderia a aliviar essa pressão e a ajudar as ações de tecnologia, embora uma fraqueza grande demais possa alimentar o medo de recessão que a bolsa já embute [13]. Até lá, seguem no radar os novos números semanais de seguro-desemprego, os rendimentos dos Treasuries e as falas dos dirigentes do Fed. Este resumo é refeito todos os dias."
+    "As pistas oficiais para o próximo payroll apontam, na maioria, para um mercado de trabalho firme. O emprego privado da ADP veio em +76 mil em nov/2026, perto da média dos 3 meses anteriores (+63 mil), sem mudar o quadro. Os pedidos de seguro-desemprego ficaram em 181 mil na semana até 12/12/2026, abaixo da média de 4 semanas (187,0 mil). Os pedidos contínuos estão em 1,683 milhão na semana até 05/12/2026 (4 semanas antes, 1,792 milhão), e as vagas abertas do JOLTS subiram para 7,74 milhões em out/2026 (antes 7,53 milhões). São sinais de emprego forte, o contrário do último payroll. A data do próximo payroll não veio nos dados coletados hoje; o horário habitual de divulgação é 8h30 de Nova York.",
+    "No quadro de hoje, com inflação alta e o Fed ligado a novas altas de juros no noticiário [5], um payroll forte tenderia a reforçar a ideia de juros altos por mais tempo e a pesar no Nasdaq. Um payroll fraco tenderia a aliviar essa pressão e a ajudar as ações de tecnologia, embora uma fraqueza grande demais possa trazer medo de recessão. A confiança nos EUA está entre os destaques desta sexta [14]. Até o payroll, vale acompanhar também os novos números semanais de seguro-desemprego, os juros do Treasury e as falas do Fed. Este resumo é refeito todos os dias."
   ],
   "manchetes": [
-    {
-      "regiao": "brasil",
-      "fonte": "InfoMoney",
-      "titulo": "S&P 500 e Nasdaq sobem 2% com ganhos de chips e depoimento de Lutnick no foco",
-      "link": "https://www.infomoney.com.br/mercados/sp-500-e-nasdaq-sobem-2-com-ganhos-de-chips-e-depoimento-de-lutnick-no-foco/",
-      "idioma": "pt",
-      "publicado_em": "2026-12-17T15:53:01+00:00",
-      "sinal": 1,
-      "porque": "Nasdaq e S&P 500 subindo forte, puxados pelos chips, é um sinal direto de força para o índice."
-    },
-    {
-      "regiao": "brasil",
-      "fonte": "Money Times",
-      "titulo": "Wall Street sobe pelo 2ª dia consecutivo com Nvidia (NVDA) em foco; Nasdaq tem alta de quase 3%",
-      "link": "https://www.moneytimes.com.br/wall-street-abertura-17-12-26-lils/",
-      "idioma": "pt",
-      "publicado_em": "2026-12-17T14:50:43+00:00",
-      "sinal": 1,
-      "porque": "Segundo dia seguido de alta em Wall Street, com a Nvidia em foco: bom humor para a tecnologia."
-    },
     {
       "regiao": "eua",
       "fonte": "MarketWatch",
@@ -40,7 +20,7 @@
       "idioma": "en",
       "publicado_em": "2026-12-17T23:11:00+00:00",
       "sinal": 1,
-      "porque": "Ações de chips entrando em mercado de alta reforçam o setor que mais pesa no Nasdaq."
+      "porque": "Ações de chips em novo mercado de alta: o setor pesa muito no Nasdaq e ajuda a puxar o índice."
     },
     {
       "regiao": "brasil",
@@ -50,17 +30,27 @@
       "idioma": "pt",
       "publicado_em": "2026-12-17T22:15:37+00:00",
       "sinal": 1,
-      "porque": "Bolsas de Nova York subindo, com o Dow fechando na máxima do dia, mostram apetite por risco."
+      "porque": "Wall Street em alta e Dow Jones fechando na máxima do dia mostram investidores dispostos a correr risco."
     },
     {
       "regiao": "brasil",
-      "fonte": "InfoMoney",
-      "titulo": "Hammack diz que são necessários “mais alguns” aumentos de juros pelo Fed",
-      "link": "https://www.infomoney.com.br/economia/hammack-diz-que-sao-necessarios-mais-alguns-aumentos-de-juros-pelo-fed/",
+      "fonte": "Investing.com Brasil",
+      "titulo": "Projeções da Micron decepcionam; Banco do Japão eleva juros",
+      "link": "https://br.investing.com/news/economy-news/projecoes-da-micron-decepcionam-banco-do-japao-eleva-juros-2157330",
       "idioma": "pt",
-      "publicado_em": "2026-12-17T13:34:45+00:00",
+      "publicado_em": "2026-12-18T09:04:23+00:00",
       "sinal": -1,
-      "porque": "Defesa de mais aumentos de juros pelo Fed é um sinal duro, ruim para as ações de tecnologia."
+      "porque": "Projeções fracas da Micron, grande fabricante de chips, e juros maiores no Japão pesam sobre a tecnologia."
+    },
+    {
+      "regiao": "brasil",
+      "fonte": "Money Times",
+      "titulo": "Banco Central do Japão eleva juros ao maior nível em 31 anos e sinaliza novas altas em meio a riscos para o iene",
+      "link": "https://www.moneytimes.com.br/banco-central-do-japao-eleva-juros-ao-maior-nivel-em-31-anos-e-sinaliza-novas-altas-em-meio-a-riscos-para-o-iene-mlem/",
+      "idioma": "pt",
+      "publicado_em": "2026-12-18T12:05:40+00:00",
+      "sinal": -1,
+      "porque": "Juros subindo no Japão, com sinal de novas altas, encarecem o dinheiro no mundo e tendem a pesar nas ações de tecnologia."
     },
     {
       "regiao": "brasil",
@@ -70,47 +60,27 @@
       "idioma": "pt",
       "publicado_em": "2026-12-17T19:32:59+00:00",
       "sinal": -1,
-      "porque": "A manchete fala em Fed preparando novas altas de juros em 2027, o que pesa no Nasdaq."
-    },
-    {
-      "regiao": "brasil",
-      "fonte": "Investing.com Brasil",
-      "titulo": "Pedidos semanais de auxílio-desemprego nos EUA atingem nível mais baixo em mais de 57 anos",
-      "link": "https://br.investing.com/news/economic-indicators/pedidos-semanais-de-auxiliodesemprego-nos-eua-atingem-nivel-mais-baixo-em-mais-de-57-anos-2156610",
-      "idioma": "pt",
-      "publicado_em": "2026-12-17T13:56:36+00:00",
-      "sinal": -1,
-      "porque": "Pedidos de seguro-desemprego muito baixos mostram emprego forte; com inflação alta, isso reforça juros altos."
-    },
-    {
-      "regiao": "europa",
-      "fonte": "CNBC Europe",
-      "titulo": "Treasury yields rise as stocks recover and oil climbs",
-      "link": "https://www.cnbc.com/2026/12/17/treasury-yields-bonds-fed.html",
-      "idioma": "en",
-      "publicado_em": "2026-12-17T09:59:56+00:00",
-      "sinal": -1,
-      "porque": "Rendimentos dos Treasuries subindo encarecem o dinheiro e reduzem o valor das ações de tecnologia."
-    },
-    {
-      "regiao": "brasil",
-      "fonte": "Investing.com Brasil",
-      "titulo": "Trump se diz decepcionado com Warsh no Fed e afirma que cortes nos juros poderiam ajudar a pagar dívida",
-      "link": "https://br.investing.com/news/economy-news/trump-se-diz-decepcionado-com-warsh-no-fed-e-afirma-que-cortes-nos-juros-poderiam-ajudar-a-pagar-divida-2157048",
-      "idioma": "pt",
-      "publicado_em": "2026-12-17T21:28:16+00:00",
-      "sinal": 0,
-      "porque": "Trump pressiona por juros mais baixos, mas a pressão política não muda sozinha a decisão do Fed: efeito misto."
+      "porque": "Fed preparando novas altas de juros significa dinheiro mais caro, o que pesa no valor das ações de tecnologia."
     },
     {
       "regiao": "eua",
       "fonte": "MarketWatch",
-      "titulo": "ECB hikes, Bank of England pauses. They split on one key question, and Fed officials are divided, too.",
-      "link": "https://www.marketwatch.com/story/ecb-hikes-bank-of-england-pauses-they-split-on-one-key-question-and-fed-officials-are-divided-too-d3ba1b34?mod=mw_rss_topstories",
+      "titulo": "The S&P 500 just jumped 4.4% in two days. Merrill Lynch’s former head of technical analysis sees a 12% drop ahead.",
+      "link": "https://www.marketwatch.com/story/the-s-p-500-just-jumped-4-4-in-two-days-merrill-lynchs-former-head-of-technical-analysis-sees-a-12-drop-ahead-7ae3ee10?mod=mw_rss_topstories",
       "idioma": "en",
-      "publicado_em": "2026-12-17T14:45:00+00:00",
+      "publicado_em": "2026-12-18T12:13:00+00:00",
       "sinal": 0,
-      "porque": "BCE e Banco da Inglaterra tomaram caminhos diferentes e o Fed aparece dividido: sinal misto."
+      "porque": "Misto: a bolsa americana subiu forte em dois dias, mas um analista conhecido alerta para uma queda à frente."
+    },
+    {
+      "regiao": "brasil",
+      "fonte": "InfoMoney",
+      "titulo": "Trump diz estar “decepcionado” com presidente do Fed e defende juros mais baixos",
+      "link": "https://www.infomoney.com.br/mundo/trump-diz-estar-decepcionado-com-presidente-do-fed-e-defende-juros-mais-baixos/",
+      "idioma": "pt",
+      "publicado_em": "2026-12-17T21:25:04+00:00",
+      "sinal": 0,
+      "porque": "Misto: Trump defende juros mais baixos, o que agradaria a bolsa, mas a crítica ao presidente do Fed traz incerteza."
     },
     {
       "regiao": "brasil",
@@ -120,27 +90,27 @@
       "idioma": "pt",
       "publicado_em": "2026-12-17T21:53:47+00:00",
       "sinal": 1,
-      "porque": "Dólar mais fraco com apetite por risco nos EUA costuma favorecer as ações de crescimento."
+      "porque": "Dólar em queda com apetite por risco nos EUA: sinal de investidores saindo da defesa e indo para as ações."
     },
     {
-      "regiao": "eua",
-      "fonte": "MarketWatch",
-      "titulo": "Bond investors aren’t getting paid enough for deficit risks and the AI debt market is ‘shaky,’ warns the founder of a $21 billion hedge fund",
-      "link": "https://www.marketwatch.com/story/bond-investors-arent-getting-paid-enough-for-deficit-risks-and-the-ai-debt-market-is-shaky-warns-the-founder-of-a-21-billion-hedge-fund-4b7120b9?mod=mw_rss_topstories",
-      "idioma": "en",
-      "publicado_em": "2026-12-17T11:26:00+00:00",
+      "regiao": "brasil",
+      "fonte": "Investing.com Brasil",
+      "titulo": "Iuane se mantém firme após alta do BOJ enquanto dólar mira oitava semana de ganhos",
+      "link": "https://br.investing.com/news/forex-news/iuane-se-mantem-firme-apos-alta-do-boj-enquanto-dolar-mira-oitava-semana-de-ganhos-2157221",
+      "idioma": "pt",
+      "publicado_em": "2026-12-18T04:06:25+00:00",
       "sinal": -1,
-      "porque": "Alerta de que o mercado de dívida ligado à IA está frágil e de risco fiscal pesa sobre juros e tecnologia."
+      "porque": "Dólar a caminho de mais uma semana de ganhos: dólar forte reduz o valor das receitas externas das empresas de tecnologia."
     },
     {
-      "regiao": "eua",
-      "fonte": "MarketWatch",
-      "titulo": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
-      "link": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a?mod=mw_rss_topstories",
-      "idioma": "en",
-      "publicado_em": "2026-12-17T09:51:00+00:00",
-      "sinal": 0,
-      "porque": "A bolsa embute mais risco de recessão do que os economistas veem: medo no preço, mas também espaço para alívio."
+      "regiao": "brasil",
+      "fonte": "Investing.com Brasil",
+      "titulo": "Ouro mantém ganhos com recuo do dólar e recuperação das ações de tecnologia",
+      "link": "https://br.investing.com/news/commodities-news/ouro-mantem-ganhos-com-recuo-do-dolar-e-recuperacao-das-acoes-de-tecnologia-2157183",
+      "idioma": "pt",
+      "publicado_em": "2026-12-18T01:39:49+00:00",
+      "sinal": 1,
+      "porque": "Recuperação das ações de tecnologia com dólar em queda: os dois movimentos ajudam o Nasdaq."
     },
     {
       "regiao": "eua",
@@ -150,17 +120,7 @@
       "idioma": "en",
       "publicado_em": "2026-12-17T19:42:00+00:00",
       "sinal": 1,
-      "porque": "Visão positiva de um grande banco sobre a Microsoft ajuda uma das maiores empresas do Nasdaq."
-    },
-    {
-      "regiao": "eua",
-      "fonte": "MarketWatch",
-      "titulo": "Why AMD and Broadcom are among Wells Fargo’s top chip stocks for next year — but Micron isn’t",
-      "link": "https://www.marketwatch.com/story/why-amd-and-broadcom-are-among-wells-fargos-top-chip-stocks-for-next-year-but-micron-isnt-d9cadfe7?mod=mw_rss_topstories",
-      "idioma": "en",
-      "publicado_em": "2026-12-17T16:28:00+00:00",
-      "sinal": 1,
-      "porque": "Recomendação de AMD e Broadcom reforça o otimismo com os chips, com a ressalva sobre a Micron."
+      "porque": "Banco grande com visão positiva para a Microsoft, uma das empresas de maior peso no Nasdaq."
     },
     {
       "regiao": "eua",
@@ -170,26 +130,76 @@
       "idioma": "en",
       "publicado_em": "2026-12-17T19:15:00+00:00",
       "sinal": 1,
-      "porque": "Perspectiva positiva para ações de cibersegurança favorece o setor de tecnologia."
+      "porque": "Expectativa de mais um ano forte para as ações de cibersegurança, setor ligado à tecnologia."
     },
     {
-      "regiao": "europa",
-      "fonte": "CNBC Europe",
-      "titulo": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
-      "link": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
+      "regiao": "eua",
+      "fonte": "CNBC",
+      "titulo": "Anthropic is set to join the Nasdaq-100. The shares should be in demand next week",
+      "link": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
       "idioma": "en",
-      "publicado_em": "2026-12-17T17:11:43+00:00",
+      "publicado_em": "2026-12-18T13:25:41+00:00",
       "sinal": 0,
-      "porque": "A OpenAI se preparando para abrir capital mostra interesse em IA, mas ainda não muda o índice."
+      "porque": "Neutro para o índice: a entrada de uma empresa muda a composição do Nasdaq 100, mas não diz se ele sobe ou cai."
+    },
+    {
+      "regiao": "brasil",
+      "fonte": "InfoMoney",
+      "titulo": "Arrecadação, confiança nos EUA, juros no Japão e mais destaques desta sexta",
+      "link": "https://www.infomoney.com.br/mercados/arrecadacao-confianca-eua-juros-japao-agenda-18122026/",
+      "idioma": "pt",
+      "publicado_em": "2026-12-18T09:22:26+00:00",
+      "sinal": 0,
+      "porque": "Neutro: avisa que a confiança nos EUA está na agenda do dia, mas o título não traz o resultado."
     }
   ],
   "descartadas": [
+    "https://www.infomoney.com.br/mercados/o-que-esperar-do-dolar-em-2027/",
+    "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+    "https://br.investing.com/news/sec-filings/in8bio-recebe-notificacao-da-nasdaq-por-preco-minimo-de-acoes-abaixo-do-exigido-93CH-2157562",
+    "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-proximo-da-estabilidade-com-fiscal-e-cenario-externo.shtml",
+    "https://br.investing.com/news/sec-filings/damora-therapeutics-capta-us-2699-milhoes-em-oferta-publica-na-nasdaq-93CH-2157534",
+    "https://br.investing.com/news/economy-news/autoridades-do-bce-colocam-na-mesa-possibilidade-de-nova-alta-dos-juros-2157524",
+    "https://br.investing.com/news/forex-news/dolar-tem-oscilacoes-discretas-ante-o-real-e-outras-divisas-de-emergentes-2157523",
+    "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-18122026/",
+    "https://www.infomoney.com.br/economia/bc-da-alemanha-preve-forte-alta-da-inflacao-no-pais-em-2027-energia-mantera-pressao/",
+    "https://br.investing.com/news/company-news/cytosorbents-recupera-conformidade-com-a-nasdaq-apos-captacao-de-capital-93CH-2157498",
+    "https://www.infomoney.com.br/mercados/inflacao-do-produtor-na-alemanha-atinge-85-anuais-em-novembro-maior-desde-2023/",
+    "https://br.investing.com/news/economy-news/kocher-ve-outra-alta-de-juros-pelo-bce-nas-condicoes-atuais-e-pede-cautela-2157445",
+    "https://br.investing.com/news/economic-indicators/bc-da-alemanha-preve-forte-alta-da-inflacao-no-pais-2157444",
+    "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-18122026/",
+    "https://www.infomoney.com.br/economia/nucleo-da-inflacao-ao-consumidor-do-japao-dispara-em-novembro/",
+    "https://www.infomoney.com.br/economia/bc-do-japao-eleva-juros-ao-maior-nivel-em-31-anos-e-sinaliza-novas-altas/",
+    "https://br.investing.com/news/analyst-ratings/bofa-reduz-precoalvo-da-general-mills-para-us-34-por-inflacao-e-queda-nas-vendas-93CH-2157433",
+    "https://br.investing.com/news/economic-indicators/banco-central-da-russia-mantem-taxa-em-14-com-inflacao-acima-da-meta-93CH-2157430",
+    "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/bc-do-japao-eleva-taxa-de-juros-a-15-maior-nivel-em-31-anos.shtml",
+    "https://br.investing.com/news/economic-indicators/mann-do-boe-defende-altas-antecipadas-de-juros-para-conter-inflacao-93CH-2157394",
+    "https://www.infomoney.com.br/mercados/minidolar-hoje-futuro-do-dolar-wdof27-18122026/",
+    "https://www.infomoney.com.br/mercados/mercados-day-trade-hoje-analistas-18122026/",
+    "https://www.moneytimes.com.br/agenda-economica-o-que-pode-mexer-com-a-bolsa-e-o-dolar-nesta-sexta-feira-mlem-4/",
+    "https://br.investing.com/news/economy-news/alta-de-juros-do-bce-em-2027-e-possivel-diz-kocher-93CH-2157339",
+    "https://www.moneytimes.com.br/tempo-real-ibovespa-18-12-26-lils/",
+    "https://br.investing.com/news/stock-market-news/ftse-100-abre-em-alta-apos-bank-of-england-manter-juros-e-vendas-no-varejo-superarem-previsoes-2157323",
+    "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+    "https://br.investing.com/news/economic-indicators/desemprego-na-suecia-sobe-para-79-em-novembro-93CH-2157290",
+    "https://br.investing.com/news/economic-indicators/inflacao-ao-consumidor-na-malasia-se-mantem-em-19-em-novembro-2157267",
+    "https://www.euronews.com/2026/12/18/japans-central-bank-raises-benchmark-interest-rate-in-bid-to-stabilise-inflation-marking-n",
+    "https://br.investing.com/news/stock-market-news/australia--acoes-fecharam-o-pregao-em-alta-e-o-indice-spasx-200-avancou-073-2157248",
+    "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
+    "https://br.investing.com/news/stock-market-news/bolsas-asiaticas-sobem-com-rally-de-wall-st-boj-eleva-juros-ao-maior-nivel-em-31-anos-2157212",
+    "https://br.investing.com/news/economy-news/banco-do-japao-eleva-juros-ao-maior-nivel-em-31-anos-2157210",
+    "https://br.investing.com/news/stock-market-news/planeje-2027-como-um-profissional-com-as-escolhas-de-ia-que-superaram-wall-street-2157201",
+    "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/diversidade-nas-empresas/2026/12/datafolha-61-convivem-com-colegas-com-deficiencia-fisica-no-trabalho.shtml",
+    "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
+    "https://br.investing.com/news/company-news/spac-da-fairmount-biotech-precifica-ipo-de-us-75-mi-no-nasdaq-93CH-2157168",
+    "https://br.investing.com/news/economic-indicators/inflacao-basica-do-japao-acelera-em-novembro-e-reforca-alta-de-juros-do-boj-2157157",
+    "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
     "https://br.investing.com/news/sec-filings/generation-income-properties-recebe-aviso-da-nasdaq-sobre-valor-minimo-de-mercado-93CH-2157128",
     "https://br.investing.com/news/sec-filings/globa-terra-converte-58-milhoes-de-acoes-classe-b-em-classe-a-na-nasdaq-93CH-2157112",
     "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
     "https://br.investing.com/news/sec-filings/quartzsea-acquisition-recebe-notificacao-da-nasdaq-por-descumprimento-de-regra-de-assembleia-anual-93CH-2157100",
     "https://www.moneytimes.com.br/ibovespa-pega-carona-com-wall-street-e-fecha-em-alta-de-087-davs/",
-    "https://www.infomoney.com.br/mundo/trump-diz-estar-decepcionado-com-presidente-do-fed-e-defende-juros-mais-baixos/",
+    "https://br.investing.com/news/economy-news/trump-se-diz-decepcionado-com-warsh-no-fed-e-afirma-que-cortes-nos-juros-poderiam-ajudar-a-pagar-divida-2157048",
     "https://www.infomoney.com.br/minhas-financas/mcmv-conselho-do-fgts-aprova-corte-de-juros-e-ampliacao-de-limites-de-financiamento/",
     "https://www.moneytimes.com.br/conselho-do-fgts-reduz-juros-do-minha-casa-minha-vida-e-reajusta-valor-maximo-de-imoveis/",
     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/conselho-do-fgts-eleva-limite-e-reduz-juros-do-minha-casa-minha-vida",
@@ -209,43 +219,6 @@
     "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/subir-juros-nao-vai-sensibilizar-trump-a-abrir-estreito-de-hormuz-e-nao-vai-resolver-el-nino-diz-galipolo.shtml",
     "https://br.investing.com/news/economy-news/acoes-europeias-se-recuperam-com-ganhos-em-tecnologia-e-commodities-bce-eleva-juros-2156891",
     "https://www.moneytimes.com.br/europa-17-12-26-lils/",
-    "https://br.investing.com/news/company-news/acao-da-silicon-laboratories-atinge-maxima-historica-de-us-22579-93CH-2156876",
-    "https://br.investing.com/news/economy-news/bce-cogita-novo-aumento-de-juros-em-marco-se-perspectivas-se-confirmarem-diz-fonte-2156875",
-    "https://br.investing.com/news/economy-news/galipolo-mira-efeitos-secundarios-de-choques-de-oferta-e-diz-que-subir-juros-nao-vai-sensibilizar-trump-2156842",
-    "https://br.investing.com/news/sec-filings/house-of-doge-sera-removida-da-nasdaq-apos-notificacao-de-inadimplencia-93CH-2156835",
-    "https://br.investing.com/news/stock-market-news/broadcom-corta-122-empregos-em-sua-sede-em-palo-alto-2156830",
-    "https://br.investing.com/news/economy-news/autoridades-do-bce-avaliam-novos-aumentos-de-juros-em-2027-com-inflacao-persistente-2156813",
-    "https://br.investing.com/news/stock-market-news/por-que-o-vanguard-sp-500-etf-esta-subindo-hoje-93CH-2156787",
-    "https://br.investing.com/news/stock-market-news/por-que-o-spdr-sp-500-etf-trust-esta-subindo-hoje-93CH-2156783",
-    "https://www.euronews.com/2026/12/17/lagarde-defends-ecb-rate-hike-but-warns-of-cloud-of-uncertainty",
-    "https://br.investing.com/news/analyst-ratings/truist-reduz-precoalvo-do-nexpoint-residential-trust-para-us-14-por-preocupacoes-com-juros-93CH-2156767",
-    "https://www.infomoney.com.br/advisor/xp-inaugura-novo-espaco-de-trabalho-em-natal-e-reforca-expansao-no-nordeste/",
-    "https://br.investing.com/news/stock-market-news/wall-street-abre-em-alta-com-impulso-de-chips-e-depoimento-de-lutnick-no-foco-2156724",
-    "https://www.infomoney.com.br/economia/pedidos-de-auxilio-desemprego-nos-eua-atingem-nivel-mais-baixo-em-mais-de-57-anos/",
-    "https://www.infomoney.com.br/onde-investir/galipolo-ou-copom-xp-mede-o-que-mais-movimenta-os-juros-futuros/",
-    "https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-17122026/",
-    "https://br.investing.com/news/company-news/opaganib-da-redhill-demonstra-atividade-contra-o-virus-nipah-em-testes-laboratoriais-93CH-2156568",
-    "https://www.euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high",
-    "https://www.moneytimes.com.br/bce-eleva-juros-em-25-pontos-base-e-retoma-ciclo-de-aperto-diante-de-pressoes-inflacionarias-jcav/",
-    "https://www.infomoney.com.br/economia/bce-eleva-juros-em-025-ponto-e-retoma-aperto-diante-de-pressoes-inflacionarias/",
-    "https://br.investing.com/news/economy-news/bce-eleva-juros-em-meio-a-choque-persistente-nos-precos-de-energia-2156536",
-    "https://www.infomoney.com.br/economia/nova-cesta-de-referencia-do-ipca-tera-pouco-efeito-na-inflacao-projetada-para-2027/",
-    "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-em-queda-acompanhando-movimento-no-exterior.shtml",
-    "https://www.euronews.com/2026/12/17/the-bank-of-england-holds-4-interest-rate-in-surprise-move",
-    "https://br.investing.com/news/forex-news/dolar-recua-ante-o-real-acompanhando-exterior-2156466",
-    "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-17122026/",
-    "https://www.infomoney.com.br/economia/banco-da-inglaterra-surpreende-mercado-e-mantem-juros-mas-pode-agir-em-fevereiro/",
-    "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
-    "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-    "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
-    "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
-    "https://br.investing.com/news/economy-news/bc-corta-projecao-de-alta-do-pib-em-2027-de-14-para-07-2156355",
-    "https://www.moneytimes.com.br/bc-corta-pela-metade-projecao-do-pib-de-2027-e-eleva-estimativa-de-inflacao-para-51/",
-    "https://www.infomoney.com.br/economia/inflacao-anual-do-consumidor-na-zona-do-euro-desacelera-para-37-em-novembro/",
-    "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-17122026/",
-    "https://www.moneytimes.com.br/rpm-e-decisoes-de-juro-na-europa-dao-o-tom-dos-negocios-ibovespa-em-dolar-sobe-nesta-quinta-feira-17-jcav/",
-    "https://www.infomoney.com.br/mercados/minidolar-hoje-futuro-do-dolar-wdof27-17122026/",
-    "https://br.investing.com/news/economic-indicators/banco-central-da-moldavia-mantem-taxa-de-juros-em-11-93CH-2156277",
-    "https://br.investing.com/news/economy-news/goldman-sachs-ve-risco-de-desaceleracao-na-australia-e-adia-corte-de-juros-do-rba-para-agosto-de-2027-93CH-2156268"
+    "https://br.investing.com/news/company-news/acao-da-silicon-laboratories-atinge-maxima-historica-de-us-22579-93CH-2156876"
   ]
 }
