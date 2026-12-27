@@ -1,11 +1,11 @@
 {
- "data": "2026-12-26",
- "escritoEm": "2026-12-26T12:50:12.625Z",
- "titulo": "Dia de poucas notícias: Trump mira empregos no exterior e a inflação alta segue no centro",
+ "data": "2026-12-27",
+ "escritoEm": "2026-12-27T17:14:32.468Z",
+ "titulo": "Tensão entre EUA e Cuba e dúvida sobre o rali de fim de ano deixam o mercado cauteloso",
  "paragrafos": [
-  "O dia tem poucas notícias ligadas ao mercado americano. A principal é que Trump quer conter a transferência de empregos ao exterior, em áreas que vão das finanças à tecnologia [1]. Isso importa para o Nasdaq porque o índice é cheio de empresas de tecnologia. Segurar empregos nos EUA pode sustentar o mercado de trabalho local, mas também pode aumentar os custos dessas empresas. Como a manchete fala de uma intenção e o efeito pode ir para os dois lados, o voto é neutro.",
-  "O outro tema é o ouro: segundo bancos de Wall Street, ele deve se recuperar em 2027, após uma liquidação brutal no fim de 2026 [2]. É uma expectativa, não um fato, e não aponta uma direção clara para as ações de tecnologia. Entre as manchetes coletadas hoje, nenhuma traz novidade sobre o Fed, a inflação americana ou as bolsas de Nova York. Por isso, quem dá o tom do dia são os dados oficiais.",
-  "Nos dados oficiais, o payroll de nov/2026 (preliminar) mostrou -6 mil vagas, contra uma média de +111 mil nos 3 meses anteriores. O desemprego caiu de 4,1% para 4,0%, e o salário médio por hora subiu 0,21% no mês e 2,97% em 12 meses. A inflação ao consumidor (CPI) está em 3,73% em 12 meses, acima da meta de 2% do Fed, e por isso vota contra. Isso coloca a economia na fase de inflação: emprego forte pesa no Nasdaq, porque reforça juros altos, e emprego fraco ajuda. É por essa lógica que o payroll fraco vota a favor, o desemprego em queda vota contra e o salário fica neutro. Os juros também ficam neutros, porque quase não se mexeram no último dado oficial, de 22/12/2026: o Treasury de 2 anos passou de 4,86% para 4,85%, e o de 10 anos ficou em 5,02%. O Nasdaq 100 vota a favor: no último fechamento disponível, de 24/12/2026, terminou em 28.003,51 pontos, alta de 0,50% no dia."
+  "O tom das notícias é de cautela. Um navio de guerra da Marinha dos EUA foi avistado perto de Cuba, enquanto cresce o temor de um ataque [1]. Em Wall Street, a preocupação de fim de ano é se o chamado rali de Natal, a alta que o mercado costuma esperar nesta época, vai faltar pelo 4º ano seguido [2]. Isso importa para o Nasdaq porque, quando o medo aumenta, o investidor tende a reduzir o risco, e as ações de tecnologia costumam sentir mais.",
+  "Os juros também preocupam: o Bitcoin se mantém perto de US$ 49.000, em meio a preocupações sobre juros e liquidez, ou seja, o dinheiro disponível para investir [3]. O lado mais positivo vem dos lucros: o crescimento dos resultados das empresas do S&P 500 passa por Nvidia e Micron, mas a manchete avisa que é assim por enquanto [4]. É uma força para a tecnologia e, ao mesmo tempo, uma dependência de poucas empresas, por isso o voto é neutro. Outra manchete pergunta se Wall Street está otimista demais para 2027 [5]. Entre as manchetes coletadas, nenhuma traz decisão ou fala nova do Fed.",
+  "Nos dados oficiais, o payroll de nov/2026 (preliminar) mostrou -6 mil vagas, contra uma média de +111 mil nos 3 meses anteriores. O desemprego caiu de 4,1% para 4,0%, e o salário médio por hora subiu 0,21% no mês e 2,97% em 12 meses. A inflação ao consumidor (CPI) está em 3,73% em 12 meses, acima da meta de 2% do Fed, e por isso vota contra. Isso coloca a economia na fase de inflação: emprego forte pesa no Nasdaq, porque reforça juros altos, e emprego fraco ajuda. Por essa lógica, o payroll fraco vota a favor, o desemprego em queda vota contra e o salário fica neutro. Os juros também ficam neutros, porque quase não se mexeram no último dado oficial, de 22/12/2026: o Treasury de 2 anos passou de 4,86% para 4,85%, e o de 10 anos ficou em 5,02%. O Nasdaq 100 vota a favor: no último fechamento disponível, de 24/12/2026, terminou em 28.003,51 pontos, alta de 0,50% no dia."
  ],
  "espera": [
   "As pistas oficiais para o próximo payroll apontam mais para emprego firme do que para fraqueza. O emprego privado (ADP) criou 76 mil vagas em nov/2026, dentro do normal recente (média de 63 mil nos 3 meses anteriores). Os pedidos de seguro-desemprego ficaram em 181 mil na semana até 19/12/2026, perto da média de 4 semanas, de 184,5 mil. Os pedidos contínuos caíram para 1,652 milhão na semana até 12/12/2026, contra 1,686 milhão 4 semanas antes. As vagas abertas (JOLTS) subiram de 7,53 milhões para 7,74 milhões em out/2026. São pistas, não uma previsão: em nov/2026, o payroll veio negativo mesmo com o ADP positivo. A data do próximo payroll não veio na coleta de hoje e, por isso, não é informada aqui.",
@@ -13,31 +13,62 @@
  ],
  "manchetes": [
   {
-   "regiao": "brasil",
-   "fonte": "InfoMoney",
-   "titulo": "Das finanças à tecnologia: Trump quer conter a transferência de empregos ao exterior",
-   "link": "https://www.infomoney.com.br/mundo/trump-empregos-qualificados-terceirizacao-exterior-empresas/",
-   "idioma": "pt",
-   "publicado_em": "2026-12-25T16:11:00+00:00",
-   "sinal": 0,
-   "porque": "Efeito misto: segurar empregos nos EUA pode sustentar o emprego local, mas também pode aumentar os custos das empresas, inclusive as de tecnologia."
+   "regiao": "europa",
+   "fonte": "CNBC Europe",
+   "titulo": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+   "link": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+   "idioma": "en",
+   "publicado_em": "2026-12-26T16:55:20+00:00",
+   "sinal": -1,
+   "porque": "O temor de um ataque a Cuba aumenta a tensão geopolítica, e em momentos assim o investidor costuma fugir do risco, o que pesa nas ações."
+  },
+  {
+   "regiao": "eua",
+   "fonte": "MarketWatch",
+   "titulo": "Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?",
+   "link": "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories",
+   "idioma": "en",
+   "publicado_em": "2026-12-27T14:00:00+00:00",
+   "sinal": -1,
+   "porque": "Mostra preocupação em Wall Street com a chance de a alta típica de fim de ano não aparecer, sinal de cautela com as bolsas de Nova York."
   },
   {
    "regiao": "brasil",
-   "fonte": "Folha Mercado",
-   "titulo": "Ouro deve se recuperar em 2027 após liquidação brutal no fim de 2026, dizem bancos de Wall Street",
-   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/ouro-deve-se-recuperar-em-2027-apos-liquidacao-brutal-no-fim-de-2026-dizem-bancos-de-wall-street.shtml",
+   "fonte": "Investing.com Brasil",
+   "titulo": "Bitcoin se mantém perto de US$ 49.000 com preocupações sobre juros e liquidez",
+   "link": "https://br.investing.com/news/cryptocurrency-news/bitcoin-se-mantem-perto-de-us-49000-com-preocupacoes-sobre-juros-e-liquidez-2161374",
    "idioma": "pt",
-   "publicado_em": "2026-12-26T00:42:00+00:00",
+   "publicado_em": "2026-12-27T03:42:15+00:00",
+   "sinal": -1,
+   "porque": "Preocupação com juros e com menos dinheiro circulando pesa nos ativos de risco, grupo que também inclui as ações de tecnologia."
+  },
+  {
+   "regiao": "eua",
+   "fonte": "MarketWatch",
+   "titulo": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
+   "link": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
+   "idioma": "en",
+   "publicado_em": "2026-12-26T13:01:00+00:00",
    "sinal": 0,
-   "porque": "Fala da expectativa de bancos de Wall Street para o ouro. Mostra o humor dos investidores, mas não aponta uma direção clara para o Nasdaq."
+   "porque": "Efeito misto: os lucros crescem com a força de Nvidia e Micron, mas depender de poucas empresas é um risco, e o título avisa que é assim por enquanto."
+  },
+  {
+   "regiao": "brasil",
+   "fonte": "Investing.com Brasil",
+   "titulo": "Wall Street está otimista demais para 2027?",
+   "link": "https://br.investing.com/news/economy-news/wall-street-esta-otimista-demais-para-2027-2161341",
+   "idioma": "pt",
+   "publicado_em": "2026-12-26T15:51:21+00:00",
+   "sinal": 0,
+   "porque": "É uma pergunta sobre excesso de otimismo para o ano que vem, não um fato novo. Pede cautela, mas não aponta uma direção clara."
   }
  ],
  "descartadas": [
-  "https://www.infomoney.com.br/minhas-financas/2027-sera-o-ano-para-comprar-seu-imovel-veja-o-que-esperar-dos-precos-e-juros/",
-  "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/desaceleracao-do-emprego-se-espalha-e-poe-freio-em-pedidos-de-demissao.shtml",
-  "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/milei-diz-que-preve-fim-inevitavel-da-inflacao-na-argentina.shtml",
-  "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
-  "https://br.investing.com/news/economic-indicators/inflacao-do-ipc-de-toquio-atinge-maior-nivel-em-18-meses-em-dezembro-2161236"
+  "https://www.moneytimes.com.br/ultima-semana-de-2026-tem-dados-de-emprego-contas-publicas-e-inflacao-confira-a-agenda-jcav/",
+  "https://br.investing.com/news/investment-ideas/investingpro-previu-queda-de-47-da-kard-enquanto-wall-street-recomendava-compra-93CH-2161382",
+  "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/como-a-menopausa-expulsa-mulheres-de-seus-empregos-no-auge-da-carreira-empresas-nao-estao-preparadas.shtml",
+  "https://www.infomoney.com.br/business/seara-marmitas-congeladas-habitos-consumo/",
+  "https://www.infomoney.com.br/politica/datafolha-40-consideram-trabalho-dos-ministros-do-stf-ruim-ou-pessimo/",
+  "https://www.infomoney.com.br/minhas-financas/2027-sera-o-ano-para-comprar-seu-imovel-veja-o-que-esperar-dos-precos-e-juros/"
  ]
 }
